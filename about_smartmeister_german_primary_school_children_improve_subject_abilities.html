@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="all">
+	<title>About Us | Smartmeister – A Simple German & Reading App for Kids</title> 
+	<meta name="description" content="Meet the team behind Smartmeister. Built by multilingual parents to help children in grades 1–5 build German reading fluency, comprehension, and confidence.">
+	<meta name="theme-color" content="#FFFDF4">
+	<link rel="icon" type="image/x-icon" href="https://smartmeister.app/smartmeister-favicon.png">
+
+	<script>document.documentElement.classList.add('js');</script>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+	<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght=12..96,500..800&amp;family=Gochi+Hand&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;icon_names=add,arrow_forward,auto_stories,block,check,check_circle,close,devices,ear_sound,family_restroom,font_download,format_line_spacing,g_translate,graphic_eq,hearing,help,lightbulb,menu_book,mic,pause,play_arrow,psychology,quiz,record_voice_over,school,science,slow_motion_video,speed,spellcheck,timer,translate,visibility,volume_up&amp;display=block" rel="stylesheet">
+	
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {
+					fontFamily: {
+						sans: ['Plus Jakarta Sans', 'sans-serif'],
+						display: ['Bricolage Grotesque', 'Plus Jakarta Sans', 'sans-serif'],
+						hand: ['Gochi Hand', 'cursive'],
+						reading: ['Andika', 'Plus Jakarta Sans', 'sans-serif'],
+					},
+					colors: {
+						primary: '#2e2195',
+						'brand-yellow': '#FFD64A',
+						'brand-accent': '#FF4D4D',
+						'light-bg': '#FFFDF4',
+						brandDeep: '#0d0b21',
+						vermillion: '#E34234',
+						ink: '#1b1550',
+						peach: '#F8CBBE',
+						'sky-soft': '#BBD9EE',
+						'pastel-blue': '#E0F2FE',
+						'pastel-green': '#DCFCE7',
+						'pastel-purple': '#F3E8FF',
+						poolDeep: '#4316A8',
+						poolLime: '#C8ED69',
+						poolPeach: '#FFC18A',
+						poolBlue: '#65BDF2',
+						poolLilac: '#D6A8FF',
+						poolMint: '#B5E7C4',
+						poolOrange: '#F98232',
+						poolSky: '#8DEBFA',
+						navy: {
+							50: '#f0f2f9',
+							100: '#e1e5f3',
+							200: '#c3cbe7',
+							300: '#94a2d5',
+							400: '#5f72bf',
+							500: '#3d4ea3',
+							600: '#2e3b83',
+							700: '#262f6b',
+							800: '#232a5a',
+							900: '#1E2B7A',
+							950: '#12173d',
+						}
+					},
+					boxShadow: {
+						'device': '0 25px 50px -12px rgba(0, 0, 0, 0.15), inset 0 0 0 8px #f8fafc, inset 0 0 0 9px #e2e8f0',
+					}
+				}
+			}
+		}
+	</script>
+	<style>
+		* { font-variant-ligatures: none; }
+		html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+		body { -webkit-tap-highlight-color: transparent; }
+		
+		.syl-a { color: #2e2195; }
+		.syl-b { color: #E34234; }
+		
+		.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+		.js .reveal.is-visible { opacity: 1; transform: none; }
+
+		.split-flag {
+			width: 20px;
+			height: 14px;
+			background-image: url('./images/language-auswahl.svg');
+			background-size: 100% 100%;
+			background-position: center;
+			background-repeat: no-repeat;
+			position: relative;
+			border-radius: 2px;
+			display: inline-block;
+			vertical-align: middle;
+			margin-right: 8px;
+			border: 1px solid rgba(0,0,0,0.1);
+		}
+
+		.custom_marker_highlight {
+			background:
+				linear-gradient(104deg, rgba(255, 214, 74, 0) 0.9%, rgba(255, 214, 74, 1) 2.4%, rgba(255, 214, 74, 0.5) 5.8%, rgba(255, 214, 74, 0.1) 93%, rgba(255, 214, 74, 0.7) 96%, rgba(255, 214, 74, 0) 98%),
+				linear-gradient(183deg, rgba(255, 214, 74, 0) 0%, rgba(255, 214, 74, 0.3) 7.9%, rgba(255, 214, 74, 0) 15%);
+			padding: 0.1em 8px;
+			box-decoration-break: clone;
+			-webkit-box-decoration-break: clone;
+			border-radius: 7.5px;
+		}
+
+		.custom_marker_highlight-green {
+			background: 
+			linear-gradient(104deg, 
+			  rgba(145, 185, 225, 0) 0.9%, 
+			  rgba(145, 185, 225, 0.7) 2.4%, 
+			  rgba(145, 185, 225, 0.35) 5.8%, 
+			  rgba(145, 185, 225, 0.07) 93%, 
+			  rgba(145, 185, 225, 0.5) 96%, 
+			  rgba(145, 185, 225, 0) 98%
+			), 
+			linear-gradient(183deg, 
+			  rgba(145, 185, 225, 0) 0%, 
+			  rgba(145, 185, 225, 0.2) 7.9%, 
+			  rgba(145, 185, 225, 0) 15%
+			);
+			padding: 0.3em 4.7px;
+			box-decoration-break: clone;
+			-webkit-box-decoration-break: clone;
+			margin: 0;
+			border-radius: 7.5px;
+		}
+
+		.swoosh {
+			background-image: url("data:image/svg+xml,%3Csvg width='300' height='16' viewBox='0 0 300 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3 11C60 4 140 3 297 8' stroke='%23FFD64A' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E");
+			background-repeat: no-repeat;
+			background-position: 0 100%;
+			background-size: 100% 0.32em;
+			padding-bottom: 0.08em;
+		}
+
+		@keyframes float {
+			0%, 100% { transform: translateY(0); }
+			50% { transform: translateY(-8px); }
+		}
+		.float-anim { animation: float 4s ease-in-out infinite; }
+
+		@media (prefers-reduced-motion: reduce) {
+			*, *::before, *::after { transition: none !important; animation: none !important; }
+			.js .reveal { opacity: 1; transform: none; }
+		}
+
+		::-webkit-scrollbar { width: 8px; }
+		::-webkit-scrollbar-track { background: #f1f1f1; }
+		::-webkit-scrollbar-thumb { background: #2e2195; border-radius: 10px; }
+		::-webkit-scrollbar-thumb:hover { background: #1a135a; }
+	</style>
+</head>
+<body class="font-sans text-slate-900 bg-light-bg overflow-x-hidden selection:bg-brand-yellow">
+
+<!-- NAVIGATION -->
+<nav class="fixed top-0 left-0 right-0 bg-light-bg/85 backdrop-blur-md z-50 border-b border-slate-200/60" aria-label="Main">
+	<div class="max-w-7xl mx-auto px-5 sm:px-6 h-16 md:h-20 flex items-center justify-between gap-3 sm:gap-4 md:gap-2 lg:gap-3 xl:gap-4">
+		<a href="./index.html" title="Home" class="text-xl sm:text-2xl font-extrabold tracking-tight text-primary shrink-0">
+			Smart<span class="text-brand-accent">|</span>meister
+		</a>
+		<div class="hidden md:flex items-center gap-8 md:gap-4 lg:gap-6 xl:gap-8">
+			<a href="./index.html#method" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">How it works</a>
+			<a href="./index.html#demo" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Try it</a>
+			<a href="./index.html#features" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Features</a>
+			<a href="./learn-german-reading-and-pronunciation-training.html" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Learn More</a>
+			<a href="./about_smartmeister_german_primary_school_children_improve_subject_abilities.html" class="font-semibold text-base md:text-sm lg:text-base text-primary border-b-2 border-primary/20 pb-1">About us</a>
+		</div>
+		<div class="flex items-center gap-3">
+			<a class="hidden lg:flex items-center text-slate-600 hover:text-primary transition font-medium text-sm pr-4 border-r border-slate-200" href="./über_smartmeister_gründer_adaptive_nachhilfe_lernapp_grundschule.html" title="Deutsch" hreflang="de">
+				<span aria-hidden="true" class="split-flag"></span><span><b>EN</b> / DE</span>
+			</a>
+			<a href="#waitlist" class="bg-primary text-white px-5 py-2.5 rounded-full font-bold hover:scale-105 transition active:scale-95 shadow-lg shadow-primary/20 text-sm sm:text-base md:text-sm lg:text-base">
+				<span class="hidden sm:inline">Get early access</span><span class="sm:hidden">Join</span>
+			</a>
+			<button id="menu-toggle" class="md:hidden text-primary p-2 -mr-2 rounded-full" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+				<svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+				</svg>
+			</button>
+		</div>
+	</div>
+	<div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 absolute w-full left-0">
+		<div class="flex flex-col px-6 py-4 gap-1 shadow-xl max-h-[calc(100vh-4rem)] overflow-y-auto">
+			<a href="./index.html#method" class="font-semibold text-base py-3 border-b border-slate-100">How it works</a>
+			<a href="./index.html#demo" class="font-semibold text-base py-3 border-b border-slate-100">Try it</a>
+			<a href="./index.html#features" class="font-semibold text-base py-3 border-b border-slate-100">Features</a>
+			<a href="./learn-german-reading-and-pronunciation-training.html" class="font-semibold text-base py-3 border-b border-slate-100">Learn more</a>
+			<a href="./about_smartmeister_german_primary_school_children_improve_subject_abilities.html" class="font-semibold text-base py-3 border-b border-slate-100 text-primary">About us</a>
+			<a class="flex items-center text-slate-600 font-medium text-sm pt-3" href="./über_smartmeister_gründer_adaptive_nachhilfe_lernapp_grundschule.html" hreflang="de"><span aria-hidden="true" class="split-flag"></span><span><b>EN</b> / DE</span></a>
+			<hr class="w-full border-b border-slate-300">
+			<p class="font-normal text-lg py-3 pt-6 text-slate-800">Insights</p>
+			<a href="./how_learning_german_language_reading_vocabulary_works_better_for_kids.html" class="font-semibold text-base py-3 border-b border-slate-100">How language really improves</a>
+			<a href="./why_children_stumble_over_german_language_learning.html" class="font-semibold text-base py-3 border-b border-slate-100">Why children struggle with German</a>
+			<a href="./learning_german_with_syllable_color_coding_segmentation.html" class="font-semibold text-base py-3 border-b border-slate-100">Learn German with colour-coded syllables</a>
+		</div>
+	</div>
+</nav>
+
+<main class="pt-24 md:pt-32">
+
+	<!-- HERO -->
+	<section class="relative max-w-5xl mx-auto px-5 sm:px-6 pt-12 pb-12 md:pt-16 md:pb-20 text-center reveal">
+		<div aria-hidden="true" class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-brand-yellow/20 blur-[100px] -z-10"></div>
+		
+		<p class="font-hand text-2xl sm:text-3xl text-vermillion -rotate-2 mb-6">Our Mission &amp; Story</p>
+		<h1 class="font-display text-[2.75rem] sm:text-6xl lg:text-[5rem] font-extrabold text-primary leading-[1.05] tracking-tight text-balance mb-8">
+			<span class="swoosh text-ink">Every child deserves a fair shot at</span><br> learning a language and building strong reading skills.
+		</h1>
+		<p class="text-lg md:text-2xl text-slate-700 max-w-3xl mx-auto leading-relaxed font-medium text-pretty">
+			Smartmeister was created by parents and educators to support multilingual and diverse learners in Germany. Because language should unlock a child&apos;s potential — <strong class="text-slate-900">never hold it back.</strong>
+		</p>
+	</section>
+
+	<!-- FOUNDER STORY BANNER -->
+	<section class="w-full py-16 px-5 sm:px-6 reveal">
+		<div class="max-w-7xl mx-auto">
+			<div class="bg-navy-900 rounded-[3rem] p-8 md:p-16 relative overflow-hidden shadow-2xl text-white">
+				<div aria-hidden="true" class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-poolDeep mix-blend-screen opacity-40 blur-[120px] pointer-events-none"></div>
+				<!--<div class="mb-6">
+					<span class="text-brand-yellow font-bold tracking-[0.2em] text-xs uppercase font-display">A PERSONAL MISSION</span>
+				</div>-->
+				<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+					<div class="lg:col-span-7 pr-0 md:pr-8">
+						<h2 class="font-display text-3xl md:text-5xl font-extrabold text-brand-yellow mb-6 leading-tight">
+							Built by parents who needed it too.
+						</h2>
+						<blockquote class="relative">
+							<span class="material-symbols-outlined absolute -top-8 -left-4 text-6xl text-brand-yellow/20 font-bold" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+							<p class="text-lg md:text-xl text-blue-100 italic leading-relaxed relative z-10 font-medium">
+								I never really fit the one-size-fits-all mold of our school system myself. It wasn't that I wasn't smart—I just learned differently. Getting slapped with a label early on really chips away at a kid's confidence. Now, as a mom in a bilingual household, I'm seeing the flip side of the struggle: How do I read a bedtime story in German or help with tricky vocabulary and word problems when my own German isn't quite at my child's level? When that happens, language skills, reading comprehension, and vocabulary take a hit.
+								<br><br>
+								Learning to read and speak a language has to adapt to the child—especially in multilingual homes where parents don't speak fluent German, because learning works differently there. That’s why we started Smartmeister. Even if parents can't read stories in German very well—or at all—their kids should still get the exact same shot at learning strong German as everyone else.&rdquo;
+							</p>
+							<footer class="mt-6 flex items-center gap-4">
+								<div>
+									<p class="text-brand-yellow font-bold text-lg font-display">— Karina Mang</p>
+									<p class="text-blue-300 text-sm font-medium">Founder of Smartmeister</p>
+								</div>
+							</footer>
+						</blockquote>
+					</div>
+					<div class="lg:col-span-5 relative flex justify-center">
+						<div class="w-full max-w-sm aspect-square rounded-[2rem] overflow-hidden shadow-2xl rotate-3 border-8 border-navy-800 bg-navy-800">
+							<img alt="Karina Mang Portrait" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" src="./images/smartmeister-founder-quote.jpg">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- THE CHALLENGE / THE WHY -->
+	<section class="py-16 md:py-24 bg-white">
+		<div class="max-w-7xl mx-auto px-5 sm:px-6">
+			<div class="text-center max-w-3xl mx-auto mb-16 reveal">
+				<p class="font-hand text-2xl text-vermillion -rotate-1 mb-3">The Reality</p>
+				<h2 class="font-display text-[2.25rem] sm:text-4xl md:text-5xl font-extrabold text-primary leading-tight tracking-tight text-balance">
+					Why language and reading skills can't wait
+				</h2>
+				<p class="text-lg text-slate-600 font-medium mt-4">
+					In Germany, kids' educational paths often start branching off before they even turn 10. Language and reading skills are the building blocks for math, science, and pretty much everything else they'll tackle in school.
+				</p>
+			</div>
+
+			<div class="grid md:grid-cols-3 gap-6 md:gap-8 reveal">
+				<!-- Stat 1 -->
+				<div class="bg-pastel-blue rounded-[2.5rem] p-8 flex flex-col justify-between shadow-sm border border-slate-100 hover:-translate-y-1 transition duration-300">
+					<div>
+						<div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center mb-6 text-primary">
+							<span class="material-symbols-outlined text-2xl font-bold">school</span>
+						</div>
+						<h3 class="font-display text-2xl font-extrabold text-primary mb-3">1 in 4 fourth graders</h3>
+						<p class="text-slate-700 font-medium text-base leading-relaxed">
+							cannot read at a basic minimum standard In Germany (IGLU Study). Schools face crowded classrooms and can rarely provide the sustained individual guidance struggling readers need.
+						</p>
+					</div>
+					<div class="mt-6 pt-4 border-t border-primary/10 flex items-center justify-between text-xs font-bold text-primary/70 uppercase tracking-widest">
+						<span>Official Data</span>
+						<span>IGLU 2021</span>
+					</div>
+				</div>
+
+				<!-- Stat 2 -->
+				<div class="bg-brand-yellow/30 rounded-[2.5rem] p-8 flex flex-col justify-between shadow-sm border border-slate-100 hover:-translate-y-1 transition duration-300">
+					<div>
+						<div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center mb-6 text-vermillion">
+							<span class="material-symbols-outlined text-2xl font-bold">family_restroom</span>
+						</div>
+						<h3 class="font-display text-2xl font-extrabold text-ink mb-3">The multilingual gap</h3>
+						<p class="text-slate-700 font-medium text-base leading-relaxed">
+							Over 40% of primary school children speak multiple languages. When parents are also learning German or working long hours, reading together can become a point of frustration rather than bonding.
+						</p>
+					</div>
+					<div class="mt-6 pt-4 border-t border-ink/10 flex items-center justify-between text-xs font-bold text-ink/70 uppercase tracking-widest">
+						<span>Bilingual Families</span>
+						<span>Stiftung Lesen</span>
+					</div>
+				</div>
+
+				<!-- Stat 3 -->
+				<div class="bg-poolPeach/30 rounded-[2.5rem] p-8 flex flex-col justify-between shadow-sm border border-slate-100 hover:-translate-y-1 transition duration-300">
+					<div>
+						<div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center mb-6 text-poolOrange">
+							<span class="material-symbols-outlined text-2xl font-bold">psychology</span>
+						</div>
+						<h3 class="font-display text-2xl font-extrabold text-ink mb-3">Reading shapes everything</h3>
+						<p class="text-slate-700 font-medium text-base leading-relaxed">
+							A child who struggles to decode a sentence will stumble on math word problems, science questions, and history texts. Early reading fluency prevents school anxiety before it begins.
+						</p>
+					</div>
+					<div class="mt-6 pt-4 border-t border-poolOrange/10 flex items-center justify-between text-xs font-bold text-poolOrange/80 uppercase tracking-widest">
+						<span>Foundational Skill</span>
+						<span>Grades 1–5</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- CORE PRINCIPLES (COMPACTED BENTO) -->
+	<section class="py-16 bg-light-bg">
+		<div class="max-w-7xl mx-auto px-5 sm:px-6">
+			<div class="mb-12 reveal">
+				<p class="font-hand text-2xl text-vermillion -rotate-1 mb-2">Our Philosophy</p>
+				<h2 class="font-display text-3xl sm:text-5xl font-extrabold text-primary leading-tight tracking-tight">
+					How we make learning stick.
+				</h2>
+			</div>
+
+			<div class="grid lg:grid-cols-12 gap-6">
+				<!-- Principle 1: Syllable method -->
+				<div class="lg:col-span-7 bg-poolLime rounded-[2.5rem] p-8 md:p-12 flex flex-col justify-between reveal min-h-[300px]">
+					<div>
+						<span class="material-symbols-outlined text-4xl text-ink mb-4 block">spellcheck</span>
+						<h3 class="font-display text-2xl md:text-3xl font-extrabold text-ink leading-tight mb-3">
+							Science-backed, child-paced learning.
+						</h3>
+						<p class="text-lg text-ink/80 font-medium max-w-xl">
+							We break words into color-coded syllables, provide read-aloud support, and offer line focus. Children decode step by step, building real confidence without shame or time pressure.
+						</p>
+					</div>
+					<div class="mt-6 inline-flex items-center gap-2 bg-ink text-white rounded-full px-4 py-2 self-start font-bold text-sm">
+						<span class="material-symbols-outlined text-poolLime text-lg">science</span> Research-Based Method
+					</div>
+				</div>
+
+				<!-- Principle 2: Independence -->
+				<div class="lg:col-span-5 bg-poolLilac rounded-[2.5rem] p-8 md:p-12 flex flex-col justify-between reveal min-h-[300px]">
+					<div>
+						<span class="material-symbols-outlined text-4xl text-ink mb-4 block">devices</span>
+						<h3 class="font-display text-2xl md:text-3xl font-extrabold text-ink leading-tight mb-3">
+							Empowering independent practice.
+						</h3>
+						<p class="text-base text-ink/80 font-medium">
+							Smartmeister reads aloud, translates tricky words on a tap, and checks comprehension — so children can make real progress even on busy evenings when parents are occupied.
+						</p>
+					</div>
+					<div class="mt-6 inline-flex items-center gap-2 bg-white text-ink rounded-full px-4 py-2 self-start font-bold text-sm">
+						<span class="material-symbols-outlined text-lg">family_restroom</span> Parent-Friendly Design
+					</div>
+				</div>
+
+				<!-- Principle 3: Comprehensive over fast -->
+				<div class="lg:col-span-5 bg-poolSky rounded-[2.5rem] p-8 md:p-12 flex flex-col justify-between reveal min-h-[300px]">
+					<div>
+						<span class="material-symbols-outlined text-4xl text-ink mb-4 block">quiz</span>
+						<h3 class="font-display text-2xl md:text-3xl font-extrabold text-ink leading-tight mb-3">
+							Comprehension first, speed last.
+						</h3>
+						<p class="text-base text-ink/80 font-medium">
+							Sounding out words is only half the battle. Quick, playful quizzes and interactive checks ensure children understand what they read — not just racing through text.
+						</p>
+					</div>
+					<div class="mt-6 inline-flex items-center gap-2 bg-white text-ink rounded-full px-4 py-2 self-start font-bold text-sm">
+						<span class="material-symbols-outlined text-lg">lightbulb</span> Deep Understanding
+					</div>
+				</div>
+
+				<!-- Principle 4: Inclusive community -->
+				<div class="lg:col-span-7 bg-poolOrange text-white rounded-[2.5rem] p-8 md:p-12 flex flex-col justify-between reveal min-h-[300px]">
+					<div>
+						<span class="material-symbols-outlined text-4xl text-brand-yellow mb-4 block">ear_sound</span>
+						<h3 class="font-display text-2xl md:text-3xl font-extrabold text-white leading-tight mb-3">
+							A toolkit for every type of learner.
+						</h3>
+						<p class="text-lg text-white/90 font-medium max-w-xl">
+							Whether a child has dyslexia, reads slowly, or speaks German as a second language, our tools adapt to their exact needs — including translation into their home language on demand.
+						</p>
+					</div>
+					<div class="mt-6 inline-flex items-center gap-2 bg-white text-poolOrange rounded-full px-4 py-2 self-start font-bold text-sm">
+						<span class="material-symbols-outlined text-lg">check_circle</span> Built for All Learners
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- LEADERSHIP TEAM SECTION -->
+	<section class="max-w-7xl mx-auto px-5 sm:px-6 py-16 md:py-24">
+		<div class="text-center max-w-3xl mx-auto mb-16 reveal">
+			<p class="font-hand text-2xl text-vermillion -rotate-1 mb-2">The Founders</p>
+			<h2 class="font-display text-3xl sm:text-5xl font-extrabold text-primary leading-tight tracking-tight">
+				Meet the team.
+			</h2>
+			<p class="text-lg text-slate-600 font-medium mt-3">
+				We are parents, designers, and engineers committed to building tools that support real families.
+			</p>
+		</div>
+
+		<div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 reveal">
+			<!-- Founder 1: Karina Mang -->
+			<div class="bg-white rounded-[2.5rem] overflow-hidden shadow-xl border border-slate-100 flex flex-col md:flex-row group transition duration-300 hover:shadow-2xl">
+				<div class="md:w-2/5 aspect-[4/5] md:aspect-auto overflow-hidden bg-slate-100">
+					<img alt="Karina Mang, Founder &amp; CEO" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="./images/smartmeister-founder-grunder-mang.jpg">
+				</div>
+				<div class="p-6 md:p-8 md:w-3/5 flex flex-col justify-center">
+					<span class="text-xs font-bold uppercase tracking-widest text-vermillion mb-1">Founder &amp; CEO</span>
+					<h3 class="font-display text-2xl font-bold text-navy-900 mb-2">Karina Mang</h3>
+					<p class="text-primary font-semibold text-sm mb-4">User Experience &amp; Product Vision</p>
+					<p class="text-slate-600 text-sm md:text-base leading-relaxed font-medium">
+						With a background in law, edu-startups, and interaction design, Karina guides the mission for inclusive literacy. As a parent raising bilingual children, she ensures every feature respects a child&apos;s natural learning speed.
+					</p>
+				</div>
+			</div>
+
+			<!-- Founder 2: Stefan Ripperger -->
+			<div class="bg-white rounded-[2.5rem] overflow-hidden shadow-xl border border-slate-100 flex flex-col md:flex-row group transition duration-300 hover:shadow-2xl">
+				<div class="md:w-2/5 aspect-[4/5] md:aspect-auto overflow-hidden bg-slate-100">
+					<img alt="Stefan Ripperger, Co-Founder" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="./images/smartmeister_cofounder_stefan.jpg">
+				</div>
+				<div class="p-6 md:p-8 md:w-3/5 flex flex-col justify-center">
+					<span class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Co-Founder</span>
+					<h3 class="font-display text-2xl font-bold text-navy-900 mb-2">Stefan Ripperger</h3>
+					<p class="text-primary font-semibold text-sm mb-4">Product Design &amp; Technology</p>
+					<p class="text-slate-600 text-sm md:text-base leading-relaxed font-medium">
+						Stefan is an award-winning product designer and engineer who translates learning science into intuitive, distraction-free technology. He is dedicated to building robust, accessible tools that children love using independently.
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- MISSION CALLOUT -->
+	<section class="py-16 md:py-20 bg-primary text-white text-center relative overflow-hidden">
+		<div aria-hidden="true" class="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-poolDeep via-primary to-poolDeep opacity-60"></div>
+		<div class="max-w-4xl mx-auto px-5 sm:px-6 relative z-10 reveal">
+			<h2 class="font-display text-3xl md:text-5xl font-extrabold leading-tight mb-4">
+				No child left behind in a one-size-fits-all world.
+			</h2>
+			<div class="w-20 h-1.5 bg-brand-yellow mx-auto rounded-full my-6"></div>
+			<p class="text-lg md:text-xl text-blue-100 font-medium max-w-2xl mx-auto">
+				We are creating an inclusive learning space where early reading difficulties are met with patience, science, and encouragement — helping children discover the joy of stories.
+			</p>
+		</div>
+	</section>
+
+</main>
+
+<!-- WAITLIST CTA -->
+<section class="bg-brand-yellow px-5 py-16 md:py-24 scroll-mt-20" id="waitlist" aria-labelledby="waitlist-title">
+	<div class="max-w-7xl mx-auto px-1 sm:px-4 lg:px-12">
+		<div class="flex flex-col lg:flex-row items-center gap-10">
+			<div class="flex-1 w-full reveal">
+				<p class="font-hand text-xl sm:text-2xl md:text-3xl text-vermillion -rotate-1">120+ families already joined</p>
+				<h2 id="waitlist-title" class="font-display text-ink font-extrabold text-4xl md:text-5xl lg:text-6xl leading-tight tracking-tight mt-1">Join early. Built for families like yours.</h2>
+				<ol class="flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-2 mt-4 sm:mt-5 mb-6 sm:mb-8 text-ink font-semibold text-sm sm:text-base">
+					<li class="flex items-center gap-2"><span class="w-7 h-7 rounded-full bg-ink text-brand-yellow text-sm font-extrabold flex items-center justify-center">1</span>Join the waitlist</li>
+					<li class="flex items-center gap-2"><span class="w-7 h-7 rounded-full bg-ink text-brand-yellow text-sm font-extrabold flex items-center justify-center">2</span>Free trial at launch</li>
+					<li class="flex items-center gap-2"><span class="w-7 h-7 rounded-full bg-ink text-brand-yellow text-sm font-extrabold flex items-center justify-center">3</span>Simple monthly plan</li>
+				</ol>
+
+				<div id="brevo-form" class="sib-form" style="background-color: transparent;">
+					<div id="sib-form-container" class="sib-form-container">
+						<div id="success-message" class="sib-form-message-panel" role="status" style="display:none; font-size:16px; text-align:left; color:#085229; background-color:#e7faf0; border-radius:16px; padding:16px; margin-bottom: 20px;">
+							<span class="sib-form-message-panel__inner-text">Welcome to Smartmeister! You&apos;re officially on the waitlist.</span>
+						</div>
+						<div id="sib-container" class="bg-white rounded-3xl p-4 sm:p-5 md:p-7 shadow-xl shadow-ink/10 text-left">
+							<form id="sib-form" method="POST" action="https://ee44b5ec.sibforms.com/serve/MUIFAP8roiQcAmmZ2SOf15NnFsPZB1evAvyhMugqTdPcaQdASXOrKVWk512cuYAwjF0J1zQdadJE7cJgqfEdxmRunowTGutIRjsPJ9Q64XdebBxD5kO1I0XXy5s2kFvk7c2aK6VpiOKxvJsszitMmyT3nRU6yb327Ulo2VAeEt7ePkzDotwXOMmwr3cXlwaRrDiotJEpqOZFivczsQ==" data-type="subscription">
+								<div class="flex flex-col sm:flex-row gap-4 mb-4">
+									<div class="flex-1">
+										<label for="FIRSTNAME" class="sr-only">Name (optional)</label>
+										<input class="w-full px-4 py-3.5 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary" type="text" id="FIRSTNAME" name="FIRSTNAME" placeholder="Name (optional)" autocomplete="given-name">
+									</div>
+									<div class="flex-1">
+										<label for="EMAIL" class="sr-only">Email</label>
+										<input class="w-full px-4 py-3.5 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary" type="email" id="EMAIL" name="EMAIL" placeholder="Email" required data-required="true" autocomplete="email">
+									</div>
+								</div>
+								<div class="sib-optin sib-form-block mb-4">
+									<div class="flex items-start gap-3">
+										<input type="checkbox" id="OPT_IN" name="OPT_IN" value="1" required data-required="true" class="w-5 h-5 shrink-0 mt-0.5 accent-[#2e2195]">
+										<label for="OPT_IN" class="text-sm text-slate-600 cursor-pointer leading-snug">
+											I agree to receive product updates and accept the privacy policy. Unsubscribe at any time.<span class="text-vermillion">*</span>
+										</label>
+									</div>
+								</div>
+								<div class="mb-5">
+									<div class="g-recaptcha" data-sitekey="YOUR_RECAPTCHA_SITE_KEY"></div>
+								</div>
+								<button class="sib-form-block__button w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-primary text-white px-8 py-4 rounded-xl font-bold hover:bg-ink transition" type="submit">
+									Join the waitlist
+									<span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+								</button>
+								<input type="hidden" name="locale" value="en">
+								<input type="hidden" name="html_type" value="simple">
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="w-full lg:w-auto flex justify-center lg:justify-end reveal">
+				<img alt="Two children giving each other a high five" class="w-[260px] md:w-[340px] lg:w-[380px] h-auto" src="./images/cta-highfive.png">
+			</div>
+		</div>
+	</div>
+</section>
+<script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white pt-14 md:pt-20 pb-10">
+	<div class="max-w-7xl mx-auto px-5 sm:px-6 grid md:grid-cols-4 gap-10 md:gap-12 border-b border-white/10 pb-10 md:pb-14">
+		<div class="md:col-span-2 space-y-5">
+			<a href="./index.html" title="Home" class="text-2xl font-extrabold tracking-tight">smart<span class="text-brand-accent">|</span>meister</a>
+			<p class="text-white/60 text-base sm:text-lg max-w-sm leading-relaxed">German reading practice for grades 1–6. Help with words and understanding.</p>
+		</div>
+		<div class="space-y-5">
+			<h3 class="text-xs font-black text-brand-yellow uppercase tracking-widest">Reading helpers</h3>
+			<ul class="space-y-2 text-white/80 font-medium">
+				<li>Read-aloud &amp; slow mode</li>
+				<li>Syllable colours &amp; line focus</li>
+				<li>One-tap translation</li>
+				<li>Comprehension quizzes</li>
+				<li>Levels for grade 1–6</li>
+			</ul>
+		</div>
+		<div class="space-y-5">
+			<h3 class="text-xs font-black text-brand-yellow uppercase tracking-widest">Insights</h3>
+			<ul class="space-y-3 text-white/80 font-medium mb-3">
+				<li><a href="./how_learning_german_language_reading_vocabulary_works_better_for_kids.html" class="inline-block py-1 hover:text-white transition">How language really improves</a></li>
+				<li><a href="./why_children_stumble_over_german_language_learning.html" class="inline-block py-1 hover:text-white transition">Why children struggle with German</a></li>
+				<li><a href="./learning_german_with_syllable_color_coding_segmentation.html" class="inline-block py-1 hover:text-white transition">Learn German with colour-coded syllables</a></li>
+			</ul>
+			<h3 class="text-xs font-black text-brand-yellow uppercase tracking-widest">Legal</h3>
+			<ul class="space-y-3 text-white/80 font-medium">
+				<li><a href="privacy_sm_lp 2.html" class="inline-block py-1 hover:text-white transition">Privacy Policy</a></li>
+				<li><a href="./imprnt_sm.html" class="inline-block py-1 hover:text-white transition">Imprint</a></li>
+				<li><a href="https://www.linkedin.com/company/smartmeister" class="inline-block py-1 hover:text-white transition">LinkedIn</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="max-w-7xl mx-auto px-5 sm:px-6 pt-8 flex flex-col md:flex-row items-center text-center md:text-left justify-between gap-4 text-white/50 text-sm font-medium">
+		<p>&copy; 2025–2026 Smartmeister Learning. All rights reserved.</p>
+		<p>Made by multilingual parents – for every child practising German reading.</p>
+	</div>
+</footer>
+
+<!-- Mobile menu -->
+<script>
+	(function () {
+		const btn = document.getElementById('menu-toggle');
+		const menu = document.getElementById('mobile-menu');
+		const icon = document.getElementById('menu-icon');
+		const OPEN = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />';
+		const CLOSED = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />';
+		function setOpen(open) {
+			menu.classList.toggle('hidden', !open);
+			btn.setAttribute('aria-expanded', String(open));
+			icon.innerHTML = open ? OPEN : CLOSED;
+		}
+		btn.addEventListener('click', () => setOpen(menu.classList.contains('hidden')));
+		menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+	})();
+</script>
+
+<!-- Scroll reveal -->
+<script>
+	(function () {
+		const items = document.querySelectorAll('.reveal');
+		if (!('IntersectionObserver' in window)) { items.forEach(el => el.classList.add('is-visible')); return; }
+		const io = new IntersectionObserver((entries) => {
+			entries.forEach(entry => {
+				if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+			});
+		}, { threshold: 0.15 });
+		items.forEach(el => io.observe(el));
+	})();
+</script>
+
+<!-- Waitlist form -->
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		const form = document.getElementById('sib-form');
+		const successMessage = document.getElementById('success-message');
+		const formContainer = document.getElementById('sib-container');
+		if (!form) return;
+		form.addEventListener('submit', function (e) {
+			e.preventDefault();
+			const email = document.getElementById('EMAIL').value;
+			const optIn = document.querySelector('input[name="OPT_IN"]').checked;
+			if (!email || !email.includes('@')) { alert('Please enter a valid email address.'); return; }
+			if (!optIn) { alert('Please check the checkbox to agree to receive product updates.'); return; }
+			if (typeof grecaptcha !== 'undefined') {
+				const recaptchaResponse = grecaptcha.getResponse();
+				if (!recaptchaResponse) { alert('Please check the "I\'m not a robot" checkbox.'); return; }
+			}
+			fetch(form.action, { method: 'POST', body: new FormData(form), mode: 'no-cors' })
+				.then(function () {
+					if (successMessage) successMessage.style.display = 'block';
+					if (formContainer) formContainer.style.display = 'none';
+				})
+				.catch(function (error) {
+					console.error('Error:', error);
+					alert('There was an error. Please try again.');
+				});
+		});
+	});
+</script>
+</body>
+</html>
