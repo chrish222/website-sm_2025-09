@@ -556,11 +556,66 @@
 		<p>Von mehrsprachigen Eltern entwickelt — für jedes Kind, das Deutsch liest.</p>
 	</div>
 </footer>
-
 <!-- Mobile menu -->
 <script>
 	(function () {
 		const btn = document.getElementById('menu-toggle');
 		const menu = document.getElementById('mobile-menu');
 		const icon = document.getElementById('menu-icon');
-		const OPEN = '<path stroke-
+		const OPEN = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />';
+		const CLOSED = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />';
+		function setOpen(open) {
+			menu.classList.toggle('hidden', !open);
+			btn.setAttribute('aria-expanded', String(open));
+			icon.innerHTML = open ? OPEN : CLOSED;
+		}
+		btn.addEventListener('click', () => setOpen(menu.classList.contains('hidden')));
+		menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+	})();
+</script>
+
+<!-- Scroll reveal -->
+<script>
+	(function () {
+		const items = document.querySelectorAll('.reveal');
+		if (!('IntersectionObserver' in window)) { items.forEach(el => el.classList.add('is-visible')); return; }
+		const io = new IntersectionObserver((entries) => {
+			entries.forEach(entry => {
+				if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+			});
+		}, { threshold: 0.15 });
+		items.forEach(el => io.observe(el));
+	})();
+</script>
+
+<!-- Waitlist form -->
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		const form = document.getElementById('sib-form');
+		const successMessage = document.getElementById('success-message');
+		const formContainer = document.getElementById('sib-container');
+		if (!form) return;
+		form.addEventListener('submit', function (e) {
+			e.preventDefault();
+			const email = document.getElementById('EMAIL').value;
+			const optIn = document.querySelector('input[name="OPT_IN"]').checked;
+			if (!email || !email.includes('@')) { alert('Please enter a valid email address.'); return; }
+			if (!optIn) { alert('Please check the checkbox to agree to receive product updates.'); return; }
+			if (typeof grecaptcha !== 'undefined') {
+				const recaptchaResponse = grecaptcha.getResponse();
+				if (!recaptchaResponse) { alert('Please check the "I\'m not a robot" checkbox.'); return; }
+			}
+			fetch(form.action, { method: 'POST', body: new FormData(form), mode: 'no-cors' })
+				.then(function () {
+					if (successMessage) successMessage.style.display = 'block';
+					if (formContainer) formContainer.style.display = 'none';
+				})
+				.catch(function (error) {
+					console.error('Error:', error);
+					alert('There was an error. Please try again.');
+				});
+		});
+	});
+</script>
+</body>
+</html>
