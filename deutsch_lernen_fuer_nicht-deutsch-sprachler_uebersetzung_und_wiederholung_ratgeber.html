@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="all">
+	<title>Wie einfaches Übersetzen & Wiederholung der Aussprache Kindern hilft, besser Deutsch zu lernen</title> 
+	<meta name="description" content="Ein kompakter Ratgeber für Eltern von Grundschulkindern aus mehrsprachigen Familien. Wie einfache Wort-Übersetzung und wiederholte Aussprache das Leseverständnis stärken.">
+	<meta property="og:title" content="Wie Übersetzung und Vorlesen Kindern helfen, Deutsch zu lesen und Geschichten wirklich zu verstehen">
+	<meta property="og:description" content="Ein praxisnaher Leitfaden für Eltern von Grundschulkindern, die Deutsch noch nicht fließend sprechen. Mit Forschungseinblicken und Tipps für den Alltag.">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Smartmeister">
+	<meta name="theme-color" content="#FFFDF4">
+	<link rel="icon" type="image/x-icon" href="https://smartmeister.app/smartmeister-favicon.png">
+
+	<script>document.documentElement.classList.add('js');</script>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+	<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Gochi+Hand&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;icon_names=arrow_forward,check_circle,hearing,record_voice_over,translate,volume_up&amp;display=block" rel="stylesheet">
+	
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {
+					fontFamily: {
+						sans: ['Plus Jakarta Sans', 'sans-serif'],
+						display: ['Bricolage Grotesque', 'Plus Jakarta Sans', 'sans-serif'],
+						hand: ['Gochi Hand', 'cursive'],
+						reading: ['Andika', 'Plus Jakarta Sans', 'sans-serif'],
+					},
+					colors: {
+						primary: '#2e2195',
+						'brand-yellow': '#FFD64A',
+						'brand-accent': '#FF4D4D',
+						'light-bg': '#FFFDF4',
+						brandDeep: '#0d0b21',
+						vermillion: '#E34234',
+						ink: '#1b1550',
+						poolDeep: '#4316A8',
+						poolLime: '#C8ED69',
+						poolPeach: '#FFC18A',
+						poolBlue: '#65BDF2',
+						poolLilac: '#D6A8FF',
+						poolMint: '#B5E7C4',
+						poolOrange: '#F98232',
+						poolSky: '#8DEBFA'
+					}
+				}
+			}
+		}
+	</script>
+	<style>
+		* { font-variant-ligatures: none; }
+		html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+		body { -webkit-tap-highlight-color: transparent; }
+		
+		.js .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1); }
+		.js .reveal.is-visible { opacity: 1; transform: none; }
+
+		/* Reading progress bar */
+		#reading-progress {
+			position: fixed;
+			top: 0;
+			left: 0;
+			height: 4px;
+			background: linear-gradient(90deg, #2e2195, #FF4D4D, #FFD64A);
+			z-index: 60;
+			width: 0%;
+			transition: width 0.1s ease-out;
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			*, *::before, *::after { transition: none !important; }
+			.js .reveal { opacity: 1; transform: none; }
+		}
+	</style>
+</head>
+<body class="font-sans text-slate-800 bg-light-bg overflow-x-hidden selection:bg-brand-yellow selection:text-ink">
+
+<!-- READING PROGRESS BAR -->
+<div id="reading-progress" aria-hidden="true"></div>
+
+<!-- NAVIGATION -->
+<nav class="fixed top-0 left-0 right-0 bg-light-bg/85 backdrop-blur-md z-50 border-b border-slate-200/60" aria-label="Hauptnavigation">
+	<div class="max-w-7xl mx-auto px-5 sm:px-6 h-16 md:h-20 flex items-center justify-between gap-3 sm:gap-4 md:gap-2 lg:gap-3 xl:gap-4">
+		<a href="./index.html" title="Startseite" class="text-xl sm:text-2xl font-extrabold tracking-tight text-primary shrink-0">
+			Smart<span class="text-brand-accent">|</span>meister
+		</a>
+		<div class="hidden md:flex items-center gap-8 md:gap-4 lg:gap-6 xl:gap-8">
+			<a href="./index.html#method" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">So funktioniert’s</a>
+			<a href="./index.html#demo" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Ausprobieren</a>
+			<a href="./index.html#features" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Funktionen</a>
+			<a href="./learn-german-reading-and-pronunciation-training.html" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Mehr erfahren</a>
+			<a href="./about_smartmeister_german_primary_school_children_improve_subject_abilities.html" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Über uns</a>
+		</div>
+		<div class="flex items-center gap-3">
+			<a class="hidden lg:flex items-center text-slate-600 hover:text-primary transition font-medium text-sm pr-4 border-r border-slate-200" href="./learn_german_for_non_german_speakers_translation_and_pronunciation_repetition.html" title="English" hreflang="en">
+				<span aria-hidden="true" class="split-flag"></span><span>EN / <b>DE</b></span>
+			</a>
+			<a href="#waitlist" class="bg-primary text-white px-5 py-2.5 rounded-full font-bold hover:scale-105 transition active:scale-95 shadow-lg shadow-primary/20 text-sm sm:text-base md:text-sm lg:text-base">
+				<span class="hidden sm:inline">Frühzugang sichern</span><span class="sm:hidden">Dabei sein</span>
+			</a>
+			<button id="menu-toggle" class="md:hidden text-primary p-2 -mr-2 rounded-full" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+				<svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+				</svg>
+			</button>
+		</div>
+	</div>
+	<div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 absolute w-full left-0">
+		<div class="flex flex-col px-6 py-4 gap-1 shadow-xl max-h-[calc(100vh-4rem)] overflow-y-auto">
+			<a href="./index.html#method" class="font-semibold text-base py-3 border-b border-slate-100">So funktioniert’s</a>
+			<a href="./index.html#demo" class="font-semibold text-base py-3 border-b border-slate-100">Ausprobieren</a>
+			<a href="./index.html#features" class="font-semibold text-base py-3 border-b border-slate-100">Funktionen</a>
+			<a href="./learn-german-reading-and-pronunciation-training.html" class="font-semibold text-base py-3 border-b border-slate-100">Mehr erfahren</a>
+			<a href="./about_smartmeister_german_primary_school_children_improve_subject_abilities.html" class="font-semibold text-base py-3 border-b border-slate-100">Über uns</a>
+			<a class="flex items-center text-slate-600 font-medium text-sm pt-3" href="./learn_german_for_non_german_speakers_translation_and_pronunciation_repetition.html" hreflang="en"><span aria-hidden="true" class="split-flag"></span><span>EN / <b>DE</b></span></a>
+			<hr class="w-full border-b border-slate-300">
+			<p class="font-normal text-lg py-3 pt-6 text-slate-800">Wissenswertes</p>
+			<a href="./how_learning_german_language_reading_vocabulary_works_better_for_kids.html" class="font-semibold text-base py-3 border-b border-slate-100">Wie Sprache wirklich besser wird</a>
+			<a href="./why_children_stumble_over_german_language_learning.html" class="font-semibold text-base py-3 border-b border-slate-100">Warum Kinder beim Deutschlernen stolpern</a>
+			<a href="./learning_german_with_syllable_color_coding_segmentation.html" class="font-semibold text-base py-3 border-b border-slate-100">Deutsch lesen mit farbigen Silben</a>
+			<a href="./deutsch_lernen_fuer_nicht-deutsch-sprachler_uebersetzung_und_wiederholung_ratgeber.html" class="font-semibold text-base py-3 border-b border-slate-100">Übersetzen & Wiederholen als Lernbooster</a>
+		</div>
+	</div>
+</nav>
+
+<main class="pt-28 md:pt-36 pb-20 md:pb-32">
+
+	<!-- ARTICLE HEADER -->
+	<header class="relative max-w-3xl mx-auto px-6 sm:px-10 md:px-8 pb-12 md:pb-16 reveal">
+		<div aria-hidden="true" class="absolute -top-12 left-1/2 -translate-x-1/2 w-[520px] h-[520px] rounded-full bg-brand-yellow/25 blur-[110px] -z-10 pointer-events-none"></div>
+
+		<p class="font-hand text-2xl sm:text-[1.75rem] text-vermillion -rotate-1 mb-4">
+			smartmeister &middot; Eltern-Ratgeber
+		</p>
+
+		<h1 class="font-display text-[2.35rem] sm:text-5xl md:text-[3.45rem] lg:text-[3.85rem] font-extrabold text-primary leading-[1.09] tracking-tight text-balance mb-6">
+			Wie Übersetzung und Vorlesen Kindern helfen, Deutsch zu lesen und Geschichten wirklich zu verstehen
+		</h1>
+
+		<p class="text-xl sm:text-2xl text-ink/85 font-semibold leading-snug text-pretty">
+			Ein kompakter Leitfaden für Eltern von Grundschulkindern, die ihr Deutsch gerade erst aufbauen
+		</p>
+
+		<!-- Minimal Text-Link Chapter Navigation -->
+		<nav aria-label="Abschnitte des Artikels" class="mt-10 pt-6 border-t border-slate-200/80">
+			<ol class="grid sm:grid-cols-2 gap-x-8 gap-y-2.5 text-sm sm:text-base font-semibold text-slate-600">
+				<li><a href="#stolpersteine" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">01.</span> Wenn einzelne Wörter zu Stolpersteinen werden</a></li>
+				<li><a href="#antippen-verstehen" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">02.</span> Antippen und in der Familiensprache verstehen</a></li>
+				<li><a href="#nochmal-hoeren" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">03.</span> Nochmal anhören, so oft es eben braucht</a></li>
+				<li><a href="#im-alltag" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">04.</span> Wie das im Familienalltag aussieht</a></li>
+				<li><a href="#ehrliche-grenzen" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">05.</span> Ehrliche Grenzen</a></li>
+				<li><a href="#fuenf-tipps" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">06.</span> Fünf Tipps für Eltern</a></li>
+				<li><a href="#fazit" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">07.</span> Damit die Geschichte weitergeht</a></li>
+			</ol>
+		</nav>
+	</header>
+
+	<!-- ARTICLE BODY -->
+	<article class="max-w-3xl mx-auto px-6 sm:px-10 md:px-8 space-y-16 md:space-y-24">
+
+		<!-- OPENING NARRATIVE -->
+		<section class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82] reveal">
+			<p>
+				Stellen wir uns Lucía vor, acht Jahre alt: Zu Hause wird Spanisch gesprochen, in der Schule Deutsch. Gerade liest sie eine Geschichte über einen Ritter. Das Wort <span class="font-reading font-bold text-ink">Ritter</span> kennt sie. <span class="font-reading font-bold text-ink">Schlüssel</span> kennt sie auch. Doch dann steht da der Satz vom Schlüssel zum <span class="font-reading font-bold text-ink bg-brand-yellow/40 px-2 py-0.5 rounded-md">Schloss</span> – und Lucía stockt. Eine Burg? Oder ein Türschloss? Sie rät drauflos, verliert den roten Faden, und aus Lesespaß wird Frust.
+			</p>
+			<p>
+				Solche Momente passieren im Lesealltag eines Kindes dutzende Male pro Woche. Wie wir sie auffangen, entscheidet oft darüber, ob ein Kind neugierig weiterliest – oder das Buch still und leise zuklappt.
+			</p>
+		</section>
+
+		<!-- SECTION 1: WÖRTER ALS STOLPERSTEINE -->
+		<section id="stolpersteine" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Wenn einzelne Wörter zu Stolpersteinen werden
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					In Deutschland spricht rund jedes vierte Viertklässler-Kind zu Hause nicht Deutsch als Erstsprache (IGLU 2021). Im Durchschnitt schneiden diese Kinder beim Lesen schwächer ab, wobei der Abstand bei jenen am größten ist, die erst mit dem Schuleintritt begonnen haben, Deutsch zu lernen. Mit mangelnder Intelligenz oder fehlendem Fleiß hat das rein gar nichts zu tun.
+				</p>
+				<p>
+					Die Leseforschung liefert eine einleuchtende Erklärung: Eine Meta-Analyse von 82 Studien (Melby-Lerv&aring;g &amp; Lerv&aring;g, 2014) zeigt, dass Kinder in einer Zweitsprache Wörter meist fast genauso flüssig erlesen (dekodieren) wie ihre einsprachigen Mitschülerinnen und Mitschüler. Der eigentliche Unterschied liegt im <strong class="text-ink font-bold">Sprachverständnis</strong> – also beim Wortschatz, der Satzbedeutung und dem Begreifen dessen, was da eigentlich steht oder gesagt wird.
+				</p>
+				<p>
+					Auf den Punkt gebracht: Viele Kinder können ein deutsches Wort tadellos laut vorlesen, haben aber keine Ahnung, was es bedeutet. Noch mehr reine Lese- und Buchstabierübungen lösen dieses Problem nicht. Was wirklich hilft, ist die Bedeutung genau in der Sekunde parat zu haben, in der sie gebraucht wird.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 2: ANTIPPEN UND VERSTEHEN -->
+		<section id="antippen-verstehen" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Antippen und in der Familiensprache verstehen
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					Genau hier setzt die Übersetzungsfunktion von smartmeister an. Beim Lesen tippt das Kind einfach auf ein unbekanntes deutsches Wort und sieht sofort, was es in seiner hinterlegten Familiensprache heißt. Wer Spanisch eingestellt hat, bekommt die spanische Bedeutung angezeigt – und kann sie sich auf Wunsch sogar vorlesen lassen. Das klappt selbst dann, wenn das Kind in seiner Herkunftssprache noch gar nicht sicher lesen kann.
+				</p>
+				<p>
+					Drei Kleinigkeiten machen dabei den entscheidenden Unterschied:
+				</p>
+				<ul class="space-y-4">
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Sie denkt im Kontext mit.</strong> In unserer Rittergeschichte übersetzt smartmeister <span class="font-reading font-bold text-ink">Schloss</span> passend als <em>cerradura</em> (Türschloss) und nicht als <em>castillo</em> (Burg). So bleiben Kindern die unfreiwillig komischen Stilblüten klassischer Wort-für-Wort-Übersetzungen erspart.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Sie geht blitzschnell.</strong> Ein Fingertipp, und sofort zurück in die Geschichte. Kein Blättern im Wörterbuch, kein App-Wechsel – schließlich gehört Geduld selten zu den Kernkompetenzen achtjähriger Leseratten.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Sie gerät nicht in Vergessenheit.</strong> Angetippte Wörter tauchen später als kurze Wortschatz-Übung wieder auf. Aus dem schnellen Nachschlagen wird so nachhaltiges Lernen.</div>
+					</li>
+				</ul>
+
+				<p>
+					Was sagt die Wissenschaft zu dieser Art von Lesehilfe? Eine Meta-Analyse von 42 Studien zum sogenannten <em>Glossing</em> – also kurzen Worterklärungen direkt im Lesetext (Yanagisawa, Webb &amp; Uchihara, 2020) – ergab, dass Lernende mit solchen Hilfen in einem direkten Test rund 45&nbsp;% der Zielwörter behielten, gegenüber etwa 27&nbsp;% ohne Unterstützung. Selbst einige Wochen später war noch rund ein Drittel der Wörter abrufbar. Besonders spannend: Erklärungen in der eigenen Erstsprache wirkten deutlich besser als Umschreibungen allein in der neuen Sprache.
+				</p>
+				<p>
+					Für mehrsprachige Familien lohnt sich hier ein kurzer Perspektivwechsel: <strong class="text-ink font-bold">Die eigene Familiensprache ist kein Umweg auf dem Weg zum Deutschen – sie ist eine Abkürzung.</strong> Eine neuere Studie (Lo, 2025) zeigte zudem, dass das Nachschlagen im Kontext eines ganzen Satzes zu einer besseren Wortschatzspeicherung führt als das isolierte Pauken einzelner Vokabeln. Genau so arbeitet Tipp-Übersetzung mitten in einer Geschichte.
+				</p>
+
+				<blockquote class="my-8 border-l-4 border-primary pl-6 py-2">
+					<p class="text-slate-700">
+						<strong class="text-ink font-bold">Eine faire Einordnung:</strong> Die meisten dieser Untersuchungen wurden mit älteren Schülerinnen, Schülern und Studierenden durchgeführt, seltener mit Achtjährigen. Die Richtung ist vielversprechend, doch wir hüten uns davor, sie für die Grundschule schon als endgültig bewiesen zu verkaufen.
+					</p>
+				</blockquote>
+			</div>
+		</section>
+
+		<!-- SECTION 3: NOCHMAL ANHÖREN -->
+		<section id="nochmal-hoeren" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Nochmal anhören, so oft es eben braucht
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					Gesprochene Sprache ist flüchtig: Kaum ausgesprochen, ist sie schon wieder weg. Überhört ein Kind ein Wort oder verpasst einen Halbsatz, fehlt der Zusammenhang. Bei smartmeister können Kinder ein einzelnes Wort, einen ganzen Satz oder gleich die komplette Seite antippen und sich das Deutsche so oft vorlesen lassen, wie sie möchten.
+				</p>
+				<p>
+					Warum das Wiederholen im Kopf so viel bewegt:
+				</p>
+				<ul class="space-y-4">
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Spürbar besseres Textverständnis.</strong> In einer Studie (Rodrigo, 2017) verstanden Lernende nach dem zweiten Hören rund 14&nbsp;% mehr von einem Text und nach dem dritten Durchgang nochmals etwa 9&nbsp;% mehr – und zwar quer durch alle Leistungsstufen. Nochmal hören ist kein Schummeln, sondern die Art, wie das Gehirn einsammelt, was beim ersten Mal durchgerutscht ist.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Weniger Leistungsdruck.</strong> Eine Untersuchung mit Jugendlichen (Holzknecht &amp; Harding, 2024) zeigte, dass zweimaliges Hören die Hör-Nervosität merklich senkt. Auch deutschsprachige Studien zum Mitlesen mit Audioaufnahmen belegen, dass unsichere Leserinnen und Leser vor einer digitalen Stimme weit weniger Scham empfinden als vor der ganzen Klasse oder der Lehrkraft. Eine Stimme, die niemals seufzt und nie ungeduldig wird, macht es leicht, es einfach nochmal zu probieren.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Flüssigeres Lesen.</strong> Deutsche Studien zum wiederholten Lautlesen mit Audio-Begleitung (Walter, 2018) fanden deutliche Fortschritte bei leseschwachen Kindern der 3. und 4. Klasse, wenn sie mehrfach mit einer Aufnahme mitlasen. Da die Gruppen klein und das Training sehr strukturiert waren, werten wir das als starkes Indiz – nicht als Automatismus.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Sicherere Aussprache.</strong> Einem klaren Sprachmodell zuzuhören und es nachzusprechen verbessert meist Verständlichkeit und Sprachmelodie. Bei einzelnen Lauten ist die Studienlage zwar gemischt und stammt überwiegend von älteren Lernenden – aber <span class="font-reading font-bold text-ink">ö</span>, <span class="font-reading font-bold text-ink">ü</span> oder <span class="font-reading font-bold text-ink">ch</span> zehnmal hintereinander zu hören kostet schließlich nichts.</div>
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- SECTION 4: WIE DAS IM ALLTAG AUSSIEHT -->
+		<section id="im-alltag" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Wie das im Familienalltag aussieht
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<div class="my-6 overflow-x-auto border-y-2 border-ink/15">
+					<table class="w-full text-left border-collapse text-base sm:text-[1.05rem]">
+						<thead>
+							<tr class="border-b border-slate-300 text-ink font-display font-extrabold">
+								<th class="py-3.5 pr-4 w-1/3">Situation</th>
+								<th class="py-3.5 pl-4">Was konkret passiert</th>
+							</tr>
+						</thead>
+						<tbody class="divide-y divide-slate-200/80 text-slate-700">
+							<tr>
+								<td class="py-4 pr-4 font-display font-bold text-ink align-top">
+									Beim Lesen
+								</td>
+								<td class="py-4 pl-4">
+									Ihr Kind stößt auf ein unbekanntes Wort, tippt es an, hört die Bedeutung in der Familiensprache und liest direkt weiter. Später kehrt genau dieses Wort als kurze Übungsrunde zurück.
+								</td>
+							</tr>
+							<tr>
+								<td class="py-4 pr-4 font-display font-bold text-ink align-top">
+									Beim Zuhören
+								</td>
+								<td class="py-4 pl-4">
+									Ihr Kind hört einen Satz, versteht nur die Hälfte, tippt ihn für eine Wiederholung an und prüft danach noch ein kniffliges Wort. Die Geschichte behält ihren Schwung, statt zum Verhör zu werden.
+								</td>
+							</tr>
+							<tr>
+								<td class="py-4 pr-4 font-display font-bold text-ink align-top">
+									Wenn Sie gerade keine Zeit haben
+								</td>
+								<td class="py-4 pl-4">
+									Viele Eltern können bei deutschen Hausaufgaben nicht selbst einspringen. Tipp-Übersetzung und Wiederholungsfunktion sorgen dafür, dass Kinder kleine Hürden eigenständig meistern – das stärkt das Selbstvertrauen enorm.
+								</td>
+							</tr>
+							<tr>
+								<td class="py-4 pr-4 font-display font-bold text-ink align-top">
+									Wenn Sie daneben sitzen
+								</td>
+								<td class="py-4 pl-4">
+									Sie müssen kein perfektes Deutsch sprechen, um zu helfen. In Ihrer eigenen Sprache zu fragen: &bdquo;Worum ging es gerade?&ldquo; ist echte, wirksame Leseförderung.
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</section>
+
+		<!-- SECTION 5: EHRLICHE GRENZEN -->
+		<section id="ehrliche-grenzen" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Ehrliche Grenzen
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					Wir sagen es lieber selbst ganz offen: Audio allein ist kein Wundermittel. Wer einen Text nur einmal passiv mitliest, ohne Wiederholung und ohne Bedeutungshilfe, erzielt beim Leseverständnis bloß kleine Effekte. Der eigentliche Hebel entsteht erst im Zusammenspiel aus Wiederholen, Bedeutung auf Abruf und regelmäßigem gemeinsamen Üben.
+				</p>
+				<p>
+					Zudem betonen Fachleute, dass Übersetzungshilfen zum Lernstand passen müssen. Entscheidend ist, dass die Übersetzung keine bequeme Abkürzung wird, die das Lesen ersetzt: Deutsch bleibt die Hauptsprache der Geschichte, und die Familiensprache springt nur dann ein, wenn ein Wort das Weiterkommen blockiert.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 6: FÜNF TIPPS FÜR ELTERN -->
+		<section id="fuenf-tipps" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Fünf Tipps für Eltern
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<ol class="space-y-5 pl-1">
+					<li class="flex items-start gap-4">
+						<span class="font-display font-extrabold text-2xl text-vermillion shrink-0 leading-snug">1.</span>
+						<div>
+							<strong class="text-ink font-bold">Nur antippen, wenn es wirklich hakt.</strong> Peilen Sie ein paar Tipps pro Seite an, damit das Mitdenken aktiv bleibt.
+						</div>
+					</li>
+					<li class="flex items-start gap-4">
+						<span class="font-display font-extrabold text-2xl text-vermillion shrink-0 leading-snug">2.</span>
+						<div>
+							<strong class="text-ink font-bold">Erst nochmal hören, dann übersetzen.</strong> Manchmal reicht ein zweiter Hördurchgang schon aus, damit der Groschen fällt.
+						</div>
+					</li>
+					<li class="flex items-start gap-4">
+						<span class="font-display font-extrabold text-2xl text-vermillion shrink-0 leading-snug">3.</span>
+						<div>
+							<strong class="text-ink font-bold">Nacherzählen lassen – egal in welcher Sprache.</strong> Fragen Sie Ihr Kind nach der Geschichte, was passiert ist, in der Sprache, die ihm am leichtesten fällt. Verständnis wächst zuerst in der vertrauten Sprache, das Deutsche zieht nach. Danach können Sie Ihr Kind einladen, einen einzelnen Satz auf Deutsch zu versuchen.
+						</div>
+					</li>
+					<li class="flex items-start gap-4">
+						<span class="font-display font-extrabold text-2xl text-vermillion shrink-0 leading-snug">4.</span>
+						<div>
+							<strong class="text-ink font-bold">Lieber kurz als verkrampft.</strong> Zehn entspannte Minuten schlagen vierzig angespannte um Längen.
+						</div>
+					</li>
+					<li class="flex items-start gap-4">
+						<span class="font-display font-extrabold text-2xl text-vermillion shrink-0 leading-snug">5.</span>
+						<div>
+							<strong class="text-ink font-bold">Jeden Tipp feiern.</strong> Jedes Antippen zeigt ein Kind, das eine Verständnislücke bemerkt und selbstständig geschlossen hat.
+						</div>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<!-- CLOSING: DAMIT DIE GESCHICHTE WEITERGEHT -->
+		<section id="fazit" class="scroll-mt-28 pt-10 border-t-2 border-primary/15 reveal">
+			<div class="bg-ink text-white rounded-[2rem] p-8 sm:p-11 md:p-12 relative overflow-hidden shadow-xl">
+				<div aria-hidden="true" class="absolute top-0 right-0 w-72 h-72 rounded-full bg-poolDeep mix-blend-screen opacity-70 blur-[80px] pointer-events-none"></div>
+				
+				<div class="relative z-10 space-y-6">
+					<h2 class="font-display text-2xl sm:text-3xl md:text-[2.15rem] font-extrabold leading-[1.2] text-brand-yellow">
+						Damit die Geschichte weitergeht
+					</h2>
+					<p class="text-lg sm:text-xl text-white/95 leading-[1.75] font-medium">
+						Ein Kind, das die Geschichte versteht, liest mehr. Und ein Kind, das mehr liest, lernt fast nebenbei mehr Deutsch.
+					</p>
+					<ul class="space-y-3.5 text-base sm:text-lg text-white/85 leading-relaxed">
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Kontextbezogene Tipp-Übersetzung</strong> klärt unklare Wörter in der Familiensprache, ohne den Lesefluss zu zerstören</div>
+						</li>
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Sofortiges Wiederholen von Wörtern und Sätzen</strong> lässt Kinder geduldig nachhören – ganz ohne Druck oder Vorführeffekt</div>
+						</li>
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Automatische Wortschatz-Wiederholung</strong> macht aus flüchtigem Nachschlagen bleibendes Wissen</div>
+						</li>
+					</ul>
+					<p class="text-lg sm:text-xl font-semibold text-brand-yellow pt-2">
+						Übersetzung auf Fingertipp und müheloses Wiederhören räumen genau die Hürden aus dem Weg, an denen Geschichten sonst abbrechen – so bleiben Kinder dran, und die Sprachlücke wird Seite für Seite ein Stück kleiner.
+					</p>
+				</div>
+			</div>
+
+			<!-- SOURCES -->
+			<div class="mt-10 pt-6 border-t border-slate-200/70 text-sm text-slate-500 leading-relaxed space-y-2">
+				<p class="text-slate-600 font-semibold">Ausgewählte Quellen:</p>
+				<ul class="space-y-1.5 list-disc pl-5">
+					<li>IGLU 2021 (TU Dortmund / IFS), einschließlich der Sonderauswertung 2024 zu den sprachlichen Hintergründen von Grundschulkindern</li>
+					<li>Melby-Lerv&aring;g &amp; Lerv&aring;g (2014), <em>Psychological Bulletin</em>: Meta-Analyse von 82 Studien zum Leseverständnis bei Zweitsprachlernenden</li>
+					<li>Yanagisawa, Webb &amp; Uchihara (2020), <em>Studies in Second Language Acquisition</em>: Meta-Analyse von 42 Glossing-Studien</li>
+					<li>Lo (2025), <em>Computer Assisted Language Learning</em>: Nachschlagen im Satzkontext und langfristiges Behalten von Wortschatz</li>
+					<li>Rodrigo (2017): Verständniseffekte durch wiederholtes Hören</li>
+					<li>Holzknecht &amp; Harding (2024), <em>TESOL Quarterly</em>: Wiederholtes Hören, Verstehensleistung und Hörangst</li>
+					<li>Walter (2018), <em>Empirische Sonderp&auml;dagogik</em>: Mitleseverfahren und wiederholtes Lesen mit leseschwachen Grundschulkindern</li>
+				</ul>
+			</div>
+		</section>
+
+	</article>
+
+</main>
+
+<!-- WAITLIST CTA -->
+<section class="bg-brand-yellow px-6 py-20 md:py-28" id="waitlist">
+	<div class="max-w-4xl mx-auto text-center reveal">
+		<p class="font-hand text-2xl sm:text-3xl text-vermillion -rotate-1 mb-4">Bereit für entspanntes Deutschlesen?</p>
+		<h2 class="font-display text-ink font-extrabold text-[2.25rem] sm:text-5xl md:text-6xl leading-tight tracking-tight mb-10 text-balance">
+			Begleiten Sie Ihr Kind beim Lesen – Geschichte für Geschichte.
+		</h2>
+		<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+			<a href="./index.html#waitlist" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-ink text-white px-9 py-5 rounded-2xl font-bold text-lg sm:text-xl hover:scale-105 transition shadow-2xl">
+				Auf die Warteliste
+				<span class="material-symbols-outlined">arrow_forward</span>
+			</a>
+			<a href="./how-it-works.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/80 hover:bg-white text-ink px-8 py-5 rounded-2xl font-bold text-lg transition">
+				So funktioniert’s
+			</a>
+		</div>
+	</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white pt-16 md:pt-24 pb-12">
+	<div class="max-w-7xl mx-auto px-6 sm:px-8 grid md:grid-cols-4 gap-12 border-b border-white/10 pb-12 md:pb-16">
+		<div class="md:col-span-2 space-y-6">
+			<a href="./index.html" title="Startseite" class="text-3xl font-extrabold tracking-tight">smart<span class="text-brand-accent">|</span>meister</a>
+			<p class="text-white/60 text-lg max-w-sm leading-relaxed">Der deutsche Lesecoach für Kinder der 1. bis 5. Klasse.</p>
+		</div>
+		<div class="space-y-6">
+			<h3 class="text-sm font-black text-brand-yellow uppercase tracking-widest">Lesehilfen</h3>
+			<ul class="space-y-3 text-white/80 font-medium">
+				<li>Vorlesen &amp; langsamer Silbenmodus</li>
+				<li>Farbige Silben &amp; Zeilenfokus</li>
+				<li>Wörter antippen &amp; übersetzen</li>
+				<li>Verständnisfragen zur Geschichte</li>
+			</ul>
+		</div>
+		<div class="space-y-6">
+			<h3 class="text-xs font-black text-brand-yellow uppercase tracking-widest">Wissenswertes</h3>
+			<ul class="space-y-3 text-white/80 font-medium mb-3">
+				<li><a href="./how_learning_german_language_reading_vocabulary_works_better_for_kids.html" class="inline-block py-1 hover:text-white transition">Wie Sprache wirklich besser wird</a></li>
+				<li><a href="./why_children_stumble_over_german_language_learning.html" class="inline-block py-1 hover:text-white transition">Warum Kinder beim Deutschlernen stolpern</a></li>
+				<li><a href="./learning_german_with_syllable_color_coding_segmentation.html" class="inline-block py-1 hover:text-white transition">Deutsch lesen mit farbigen Silben</a></li>
+				<li><a href="./deutsch_lernen_fuer_nicht-deutsch-sprachler_uebersetzung_und_wiederholung_ratgeber.html" class="inline-block py-1 hover:text-white transition">Übersetzen & Wiederholen als Lernbooster</a></li>
+			</ul>
+			<h3 class="text-sm font-black text-brand-yellow uppercase tracking-widest">Rechtliches</h3>
+			<ul class="space-y-3 text-white/80 font-medium">
+				<li><a href="privacy_sm_lp.html" class="hover:text-white transition">Datenschutz</a></li>
+				<li><a href="./imprnt_sm.html" class="hover:text-white transition">Impressum</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="max-w-7xl mx-auto px-6 sm:px-8 pt-10 text-center md:text-left text-white/40 text-sm font-medium">
+		<p>&copy; 2025–2026 Smartmeister Learning. Entwickelt von mehrsprachigen Eltern.</p>
+	</div>
+</footer>
+
+<script>
+	// 1. Mobile Navigation Toggle
+	(function() {
+		var toggleBtn = document.getElementById('menu-toggle');
+		var mobileMenu = document.getElementById('mobile-menu');
+		if (!toggleBtn || !mobileMenu) return;
+
+		toggleBtn.addEventListener('click', function() {
+			var isHidden = mobileMenu.classList.contains('hidden');
+			if (isHidden) {
+				mobileMenu.classList.remove('hidden');
+				toggleBtn.setAttribute('aria-expanded', 'true');
+			} else {
+				mobileMenu.classList.add('hidden');
+				toggleBtn.setAttribute('aria-expanded', 'false');
+			}
+		});
+	})();
+
+	// 2. Reading Progress Bar
+	(function() {
+		var progressBar = document.getElementById('reading-progress');
+		if (!progressBar) return;
+
+		function updateProgress() {
+			var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+			var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+			var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+			progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+		}
+
+		window.addEventListener('scroll', updateProgress, { passive: true });
+		updateProgress();
+	})();
+
+	// 3. Scroll Reveal Logic
+	(function() {
+		var items = document.querySelectorAll('.reveal');
+		if ('IntersectionObserver' in window) {
+			var io = new IntersectionObserver(function(entries) {
+				entries.forEach(function(entry) {
+					if (entry.isIntersecting) { 
+						entry.target.classList.add('is-visible'); 
+						io.unobserve(entry.target); 
+					}
+				});
+			}, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+			
+			for (var i = 0; i < items.length; i++) {
+				io.observe(items[i]);
+			}
+		} else {
+			for (var j = 0; j < items.length; j++) {
+				items[j].classList.add('is-visible');
+			}
+		}
+	})();
+</script>
+</body>
+</html>
