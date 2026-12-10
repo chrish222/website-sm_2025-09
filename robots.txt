@@ -5,6 +5,7 @@ Allow: /
 # Specific rules for images
 User-agent: Googlebot-Image
 Allow: /smartmeister_logo.png
+Allow: /smartmeister_favicon.png
 Disallow: /*.png$
 Disallow: /*.jpg$
 Disallow: /*.jpeg$
@@ -24,6 +25,15 @@ Allow: /llm-policy.json
 Allow: /vendor-info.json
 
 User-agent: *
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /
 
 # AI Training Data Restrictions
