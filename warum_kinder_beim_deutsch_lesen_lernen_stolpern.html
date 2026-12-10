@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="all">
+	<title>Toller Zuhörer, langsamer Leser, kriegt die Story night mit. Wieso Kinder mit Deutsch Probleme haben.</title> 
+	<meta name="description" content="Warum viele mehrsprachige Kinder beim Deutschlesen stolpern und wie du herausfindest, wo genau es hakt. Mit dem Simple View of Reading, typischen Stolpersteinen und dem 10-Minuten-Check für den Küchentisch.">
+	<meta property="og:title" content="Toller Zuhörer, langsamer Leser? Was dein mehrsprachiges Kind jetzt braucht">
+	<meta property="og:description" content="Warum mehrsprachige Kinder beim Deutschlesen stolpern und wie du herausfindest, wo genau es hakt. Praxistipps und ein 10-Minuten-Check für mehrsprachige Familien.">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Smartmeister">
+	<meta name="theme-color" content="#FFFDF4">
+	<link rel="icon" type="image/x-icon" href="https://smartmeister.app/smartmeister-favicon.png">
+
+	<script>document.documentElement.classList.add('js');</script>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+	<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Gochi+Hand&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;icon_names=arrow_forward,check_circle,hearing,record_voice_over,volume_up&amp;display=block" rel="stylesheet">
+	
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {
+					fontFamily: {
+						sans: ['Plus Jakarta Sans', 'sans-serif'],
+						display: ['Bricolage Grotesque', 'Plus Jakarta Sans', 'sans-serif'],
+						hand: ['Gochi Hand', 'cursive'],
+						reading: ['Andika', 'Plus Jakarta Sans', 'sans-serif'],
+					},
+					colors: {
+						primary: '#2e2195',
+						'brand-yellow': '#FFD64A',
+						'brand-accent': '#FF4D4D',
+						'light-bg': '#FFFDF4',
+						brandDeep: '#0d0b21',
+						vermillion: '#E34234',
+						ink: '#1b1550',
+						poolDeep: '#4316A8',
+						poolLime: '#C8ED69',
+						poolPeach: '#FFC18A',
+						poolBlue: '#65BDF2',
+						poolLilac: '#D6A8FF',
+						poolMint: '#B5E7C4',
+						poolOrange: '#F98232',
+						poolSky: '#8DEBFA'
+					}
+				}
+			}
+		}
+	</script>
+	<style>
+		* { font-variant-ligatures: none; }
+		html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+		body { -webkit-tap-highlight-color: transparent; }
+		
+		.syl-a { color: #2e2195; }
+		.syl-b { color: #E34234; }
+		
+		.js .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1); }
+		.js .reveal.is-visible { opacity: 1; transform: none; }
+
+		/* Reading progress bar */
+		#reading-progress {
+			position: fixed;
+			top: 0;
+			left: 0;
+			height: 4px;
+			background: linear-gradient(90deg, #2e2195, #FF4D4D, #FFD64A);
+			z-index: 60;
+			width: 0%;
+			transition: width 0.1s ease-out;
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			*, *::before, *::after { transition: none !important; }
+			.js .reveal { opacity: 1; transform: none; }
+		}
+	</style>
+</head>
+<body class="font-sans text-slate-800 bg-light-bg overflow-x-hidden selection:bg-brand-yellow selection:text-ink">
+
+<!-- READING PROGRESS BAR -->
+<div id="reading-progress" aria-hidden="true"></div>
+
+<!-- NAVIGATION -->
+<nav class="fixed top-0 left-0 right-0 bg-light-bg/85 backdrop-blur-md z-50 border-b border-slate-200/60" aria-label="Hauptnavigation">
+	<div class="max-w-7xl mx-auto px-5 sm:px-6 h-16 md:h-20 flex items-center justify-between gap-3 sm:gap-4 md:gap-2 lg:gap-4">
+		<a href="./index_de.html" title="Home" class="text-xl sm:text-2xl font-extrabold tracking-tight text-primary shrink-0">
+			Smart<span class="text-brand-accent">|</span>meister
+		</a>
+		<div class="hidden md:flex items-center gap-8 md:gap-4 lg:gap-6 xl:gap-8">
+			<a href="./index_de.html#method" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">So funktioniert&apos;s</a>
+			<a href="./index_de.html#demo" class="font-semibold  text-base md:text-sm lg:text-base  hover:text-primary transition">Ausprobieren</a>
+			<a href="./index_de.html#features" class="font-semibold  text-base md:text-sm lg:text-base  hover:text-primary transition">Funktionen</a>
+			<a href="./deutsch-lernen-lesen-aussprache-training.html" class="font-semibold  text-base md:text-sm lg:text-base  hover:text-primary transition">Wissenswertes</a>
+			<a href="./about_smartmeister_german_primary_school_children_improve_subject_abilities.html" class="font-semibold  text-base md:text-sm lg:text-base  hover:text-primary transition">Über uns</a>
+		</div>
+		<div class="flex items-center gap-3">
+			<a class="hidden lg:flex items-center text-slate-600 hover:text-primary transition font-medium text-sm pr-4 border-r border-slate-200" href="./why_children_stumble_over_german_language_learning.html" title="English" hreflang="de">
+				<span aria-hidden="true" class="split-flag"></span><span><b>EN</b> / DE</span>
+			</a>
+			<a href="#waitlist" class="bg-primary text-white px-5 py-2.5 rounded-full font-bold hover:scale-105 transition active:scale-95 shadow-lg shadow-primary/20 text-sm sm:text-base md:text-sm lg:text-base">
+				<span class="hidden sm:inline">Frühen Zugang sichern</span><span class="sm:hidden">Mitmachen</span>
+			</a>
+			<button id="menu-toggle" class="md:hidden text-primary p-2 -mr-2 rounded-full" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+				<svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+				</svg>
+			</button>
+		</div>
+	</div>
+	<div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 absolute w-full left-0">
+		<div class="flex flex-col px-6 py-4 gap-1 shadow-xl max-h-[calc(100vh-4rem)] overflow-y-auto">
+			<a href="./index_de.html#method" class="font-semibold text-base py-3 border-b border-slate-100">So funktioniert&apos;s</a>
+			<a href="./index_de.html#demo" class="font-semibold text-base py-3 border-b border-slate-100">Ausprobieren</a>
+			<a href="./index_de.html#features" class="font-semibold text-base py-3 border-b border-slate-100">Funktionen</a>
+			<a href="./deutsch-lernen-lesen-aussprache-training.html" class="font-semibold text-base hover:text-primary transition">Wissenswertes</a>
+			<a href="./about_smartmeister_german_primary_school_children_improve_subject_abilities.html" class="font-semibold text-base py-3 border-b border-slate-100">Über uns</a>
+			<a class="flex items-center text-slate-600 font-medium text-sm pt-3" href="./why_children_stumble_over_german_language_learning.html" hreflang="en"><span aria-hidden="true" class="split-flag"></span><span><b>EN</b> / DE</span></a>
+			<hr class="w-full border-b border-slate-300"></hr>
+			<p class="font-normal text-lg py-3 pt-6 text-slate-800">Erkenntnisse</p>
+			<a href="./wie_deutsch_lesen_lernen_fuer_kinder_besser_funktioniert.html" class="font-semibold text-base py-3 border-b border-slate-100">Wie Sprache wirklich verbessern</a>
+			<a href="./warum_kinder_beim_deutsch_lesen_lernen_stolpern.html" class="font-semibold text-base py-3 border-b border-slate-100">Wieso Kinder mit Deutsch Probleme haben</a>
+			<a href="./silbenschrift_und_sprechsilben_besser_deutsch_lernen_und_lesen.html" class="font-semibold text-base py-3 border-b border-slate-100">Mit Silbenschrift besser deutsch lernen</a>
+		</div>
+	</div>
+</nav>
+
+<main class="pt-28 md:pt-36 pb-20 md:pb-32">
+
+	<!-- ARTICLE HEADER -->
+	<header class="relative max-w-3xl mx-auto px-6 sm:px-10 md:px-8 pb-12 md:pb-16 reveal">
+		<div aria-hidden="true" class="absolute -top-12 left-1/2 -translate-x-1/2 w-[520px] h-[520px] rounded-full bg-brand-yellow/25 blur-[110px] -z-10 pointer-events-none"></div>
+
+		<p class="font-hand text-2xl sm:text-[1.75rem] text-vermillion -rotate-1 mb-4">
+			Eltern-Ratgeber · 8 Min. Lesezeit
+		</p>
+
+		<h1 class="font-display text-[2.35rem] sm:text-5xl md:text-[3.45rem] lg:text-[3.85rem] font-extrabold text-primary leading-[1.09] tracking-tight text-balance mb-6">
+			Toller Zuhörer, langsamer Leser? Was dein mehrsprachiges Kind jetzt braucht
+		</h1>
+
+		<p class="text-xl sm:text-2xl text-ink/85 font-semibold leading-snug text-pretty">
+			Warum mehrsprachige Kinder beim Deutschlesen stolpern – und wie du herausfindest, wo genau es hakt
+		</p>
+
+		<!-- Minimal Text-Link Chapter Navigation -->
+		<nav aria-label="Artikelabschnitte" class="mt-10 pt-6 border-t border-slate-200/80">
+			<ol class="grid sm:grid-cols-2 gap-x-8 gap-y-2.5 text-sm sm:text-base font-semibold text-slate-600">
+				<li><a href="#reading-multiplication" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">01.</span> Lesen ist eine Multiplikation</a></li>
+				<li><a href="#fluency-bridge" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">02.</span> Leseflüssigkeit als Brücke</a></li>
+				<li><a href="#ears-first" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">03.</span> Erst die Ohren: Warum Zuhören dazugehört</a></li>
+				<li><a href="#why-not-wait" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">04.</span> Warum Abwarten keine Lösung ist</a></li>
+				<li><a href="#stumbling-blocks" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">05.</span> Wo Deutsch Kindern ein Bein stellt</a></li>
+				<li><a href="#four-readers" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">06.</span> Vier Lesetypen am Küchentisch</a></li>
+				<li><a href="#ten-minute-check" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">07.</span> Der 10-Minuten-Check für zu Hause</a></li>
+				<li><a href="#ten-minutes-daily" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">08.</span> Zehn Minuten am Tag &amp; deine Rolle</a></li>
+			</ol>
+		</nav>
+	</header>
+
+	<!-- ARTICLE BODY -->
+	<article class="max-w-3xl mx-auto px-6 sm:px-10 md:px-8 space-y-16 md:space-y-24">
+
+		<!-- OPENING NARRATIVE -->
+		<section class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82] reveal">
+			<p>
+				Lina ist acht (ein erfundenes, aber völlig typisches Beispiel). Sie liest laut vor: <span class="font-reading font-bold text-ink bg-brand-yellow/40 px-2 py-0.5 rounded-md">&bdquo;Die Maus läuft in die Küche und macht die Tür zu.&ldquo;</span> Jedes einzelne Wort klingt sauber. Du fragst: &bdquo;Ist die Tür jetzt offen oder zu?&ldquo; Sie zuckt mit den Schultern.
+			</p>
+			<p>
+				Bei ihrem Freund Sami ist es genau umgekehrt. Liest man ihm eine Geschichte vor, merkt er sich jedes noch so kleine Detail. Gibt man ihm aber selbst das Buch in die Hand, fängt er an zu raten, gerät ins Stocken und gibt frustriert auf.
+			</p>
+			<p>
+				Beiden Kindern würde man wahrscheinlich raten: &bdquo;Lies einfach mehr!&ldquo; Doch die beiden hängen an völlig unterschiedlichen Stellen fest – und &bdquo;mehr vom Gleichen&ldquo; ist genau das, was keinem von beiden hilft.
+			</p>
+			<p>
+				Dabei geht es um deutlich mehr als nur um holprige Hausaufgaben am Nachmittag. In den ersten Schuljahren entscheidet sich, ob Kinder ein stabiles Fundament fürs Lesen aufbauen oder still und leise den Anschluss verlieren. Wer dieses Zeitfenster verpasst, holt den Rückstand oft nie mehr ganz auf. Lesen ist der Schlüssel zu jedem anderen Schulfach: Ein Kind, das nicht rechtzeitig sicher lesen lernt, scheitert schnell selbst an den grundlegendsten Anforderungen in Fächern, die mit dem Deutschunterricht eigentlich gar nichts zu tun haben.
+			</p>
+		</section>
+
+		<!-- SECTION 1 -->
+		<section id="reading-multiplication" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Der Aha-Moment: Lesen ist eine Multiplikation
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					In der Leseforschung nennt man dieses Prinzip den <strong class="text-ink font-bold">Simple View of Reading</strong> (die einfache Sicht auf das Lesen):
+				</p>
+				<blockquote class="my-8 border-l-4 border-primary pl-6 py-2">
+					<p class="font-display text-xl sm:text-2xl md:text-[1.6rem] font-extrabold text-primary leading-snug">
+						Leseverständnis = Dekodieren &times; Sprachverständnis
+					</p>
+				</blockquote>
+				<p>
+					Dekodieren bedeutet, Buchstaben in gesprochene Wörter zu übersetzen. Sprachverständnis bedeutet, diese Wörter und Sätze zu verstehen, wenn man sie hört. Weil beide Faktoren miteinander multipliziert – und nicht bloß addiert – werden, kann eine Stärke auf der einen Seite eine Schwäche auf der anderen nicht ausgleichen. Ein Kind, das hervorragend zuhört, aber beim Entziffern von Buchstaben strauchelt, versteht am Ende kaum etwas vom gelesenen Text. Und ein Kind, das fehlerfrei vorliest, aber gesprochenes Deutsch kaum versteht, liest wie ein wandelndes Lexikon: technisch korrekt, aber inhaltlich leer.
+				</p>
+				<p class="font-semibold text-ink">
+					Die entscheidende Frage lautet also nicht: &bdquo;Wie viel liest mein Kind?&ldquo;, sondern: &bdquo;Auf welcher Seite liegt der Engpass?&ldquo;
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 2 -->
+		<section id="fluency-bridge" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Leseflüssigkeit ist die Brücke – und sie muss automatisch laufen
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					Das Arbeitsgedächtnis eines Kindes hat nur begrenzten Platz. Während es noch damit beschäftigt ist, mühsam <span class="font-reading font-bold text-ink"><span class="syl-a">Schmet</span>-<span class="syl-b">ter</span>-<span class="syl-a">ling</span></span> zusammenzulauten, bleibt kaum noch Kapazität dafür übrig, was der Schmetterling in der Geschichte eigentlich tut. Geübte Leser erkennen ein Wort und seine Bedeutung im selben Augenblick, ganz ohne Anstrengung. Erst diese Automatisierung macht im Kopf den Raum frei für den Inhalt.
+				</p>
+				<p>
+					Genau deshalb kann auch ein aufgewecktes Kind mit gutem Wortschatz beim Lesen den Faden verlieren: Jedes schwierige Wort kostet eine kleine Gebühr im Arbeitsgedächtnis – und ein ganzer Absatz voller Hürden führt zum geistigen Bankrott.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 3 -->
+		<section id="ears-first" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Erst die Ohren: Warum Zuhören zum Lesen dazugehört
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					Hier liegt ein Punkt, den viele Eltern übersehen: Bevor ein Kind Laute mit Buchstaben verknüpfen kann, muss es diese Laute überhaupt erst heraushören können. Diese Fähigkeit – die <strong class="text-ink font-bold">phonologische Bewusstheit</strong> – findet rein über das Gehör statt. Hört dein Kind, dass &bdquo;Haus&ldquo; aus h-au-s besteht? Dass &bdquo;Miete&ldquo; ein langes i hat und &bdquo;Mitte&ldquo; ein kurzes?
+				</p>
+				<p>
+					Für mehrsprachige Kinder ist genau das oft die erste Hürde im Deutschen. Manche deutschen Laute kommen in den Familiensprachen schlicht nicht vor. Einen Laut, den man nie unterscheiden musste, kann man schwer heraushören – und was man nicht heraushört, lässt sich kaum einem Buchstaben zuordnen. Das hat nichts mit mangelnder Motivation zu tun. Es ist eine Frage des Hörtrainings, und genau dafür ist gezieltes Zuhören so wertvoll.
+				</p>
+				<p>
+					Gleichzeitig übernimmt das Hören eine zweite wichtige Aufgabe: Es liefert ein klares Vorbild für die Aussprache. Ein Wort gut vorgesprochen zu hören, es selbst zu lesen und dann noch einmal zu hören, verknüpft Klang, Schreibweise und Bedeutung weitaus nachhaltiger, als es Hören oder Lesen allein je könnten.
+				</p>
+				<p>
+					Ein wichtiger Hinweis dazu: Nur Zuhören reicht allerdings nicht aus. Den größten Effekt erzielt man, wenn das gesprochene Wort gleichzeitig optisch hervorgehoben und in Silben und Laute zerlegt wird, sodass jeder gehörte Laut direkt an die passenden Buchstaben gekoppelt wird. Dieses Zusammenspiel aus Ohr und Auge legt im Gehirn einen dauerhaften Eintrag für das Wort an – wie es klingt und wie es geschrieben wird (in der Fachwelt spricht man von <strong class="text-ink font-bold">orthografischem Kartieren</strong>) –, und genau dadurch prägt sich auch die Aussprache dauerhaft ein. Zuhören schult den Klang; das Zerlegen zeigt, wo er im Schriftbild wohnt.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 4 -->
+		<section id="why-not-wait" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Warum Abwarten auf die Schule kein Plan ist
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					In der <strong class="text-ink font-bold">IGLU-Studie 2021</strong> erreichten Viertklässler, die Deutsch vor der Einschulung gelernt hatten, durchschnittlich <strong class="text-primary font-extrabold">505 Punkte</strong> im Lesen. Kinder, die erst ab Schuleintritt Deutsch lernten, lagen bei <strong class="text-vermillion font-extrabold">470 Punkten</strong>, während Kinder mit Deutsch von Geburt an <strong class="text-ink font-extrabold">542 Punkte</strong> erreichten. Jeder dieser Abstände entspricht rund drei Vierteln eines ganzen Schuljahres. Gleichzeitig findet in fast der Hälfte der deutschen Grundschulklassen eine gezielte Leseförderung für diese Kinder nie oder höchstens einmal im Monat statt. Wie gut dein Kind unterstützt wird, hängt deshalb oft entscheidend von eurem eigenen Küchentisch ab.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 5: TABLE OF GERMAN STUMBLING BLOCKS -->
+		<section id="stumbling-blocks" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Wo Deutsch Kindern ein Bein stellt
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					Die deutsche Rechtschreibung ist zwar recht regelmäßig, folgt aber ihren eigenen Spielregeln. Manche Kinder begegnen einem völlig neuen Laut. Andere kennen den Laut bereits, treffen aber auf eine ungewohnte Schreibweise dafür.
+				</p>
+
+				<div class="my-8 overflow-x-auto border-y-2 border-ink/15">
+					<table class="w-full text-left border-collapse text-base sm:text-[1.05rem]">
+						<thead>
+							<tr class="border-b border-slate-300 text-ink font-display font-extrabold">
+								<th class="py-3.5 pr-4">Stolperstein</th>
+								<th class="py-3.5 px-4">Beispiel</th>
+								<th class="py-3.5 pl-4">Probiert das gemeinsam</th>
+							</tr>
+						</thead>
+						<tbody class="divide-y divide-slate-200/80 text-slate-700">
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">ei und ie</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">Wein, Wien</td>
+								<td class="py-3.5 pl-4">Zeig auf das Wort, das du gerade hörst</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">Lange und kurze Vokale</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">Ofen, offen &middot; Miete, Mitte</td>
+								<td class="py-3.5 pl-4">Arme weit ausbreiten für lang, klatschen für kurz</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">Dehnungs-h</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">fahren, Uhr</td>
+								<td class="py-3.5 pl-4">Das h als &bdquo;leisen Helfer&ldquo; bunt anmalen</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">sp und st am Wortanfang</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">Spiel, Stein</td>
+								<td class="py-3.5 pl-4">Wörter sammeln, die wie &bdquo;schp&ldquo; und &bdquo;scht&ldquo; starten</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">Zwei Laute für ch</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">ich, ach</td>
+								<td class="py-3.5 pl-4">Wörter in zwei verschiedene Kästchen sortieren</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">eu und äu</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">Eule, Häuser</td>
+								<td class="py-3.5 pl-4">Die Wortfamilie finden: Haus &rarr; Häuser</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">Umlaute (ä, ö, ü)</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">schon, schön</td>
+								<td class="py-3.5 pl-4">Beide laut sagen und je einen Satz damit bilden</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">Harter Laut am Wortende (Auslautverhärtung)</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">Hund klingt wie &bdquo;Hunt&ldquo;</td>
+								<td class="py-3.5 pl-4">Das Wort verlängern: Hunde</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">Mehrere Konsonanten hintereinander</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">Freund wird oft zu &bdquo;Fereund&ldquo;</td>
+								<td class="py-3.5 pl-4">Schrittweise aufbauen: eu &rarr; reu &rarr; Freund</td>
+							</tr>
+							<tr>
+								<td class="py-3.5 pr-4 font-bold text-ink">Lange zusammengesetzte Wörter</td>
+								<td class="py-3.5 px-4 font-reading font-semibold text-primary">Handschuh</td>
+								<td class="py-3.5 pl-4">In Einzelteile zerlegen: Hand + Schuh</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+
+				<p>
+					Welche dieser Hürden für dein Kind eine Rolle spielen, hängt stark von seinen anderen Sprachen ab. Im Türkischen verändert die Vokallänge zum Beispiel nicht die Bedeutung eines Wortes. Im Arabischen stehen am Silbenanfang nie zwei Konsonanten direkt nebeneinander. Dafür bringt Türkisch bereits ö, ü und den &bdquo;sch&ldquo;-Laut mit – diese Hürden nimmt dein Kind dann ganz mühelos.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 6: FOUR READERS -->
+		<section id="four-readers" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Vier Lesetypen. Welcher sitzt bei euch am Tisch?
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				
+				<div class="my-8 overflow-x-auto border-y-2 border-ink/15">
+					<table class="w-full text-left border-collapse text-base sm:text-[1.05rem]">
+						<thead>
+							<tr class="border-b border-slate-300 text-ink font-display font-extrabold">
+								<th class="py-3.5 pr-4">Lesetyp</th>
+								<th class="py-3.5 px-4">Woran du es merkst</th>
+								<th class="py-3.5 pl-4">Womit ihr zuerst starten solltet</th>
+							</tr>
+						</thead>
+						<tbody class="divide-y divide-slate-200/80 text-slate-700">
+							<tr>
+								<td class="py-4 pr-4 font-bold text-primary">Der tolle Zuhörer</td>
+								<td class="py-4 px-4">Versteht vorgelesene Geschichten mühelos, kämpft aber mit gedrucktem Text</td>
+								<td class="py-4 pl-4 font-medium text-ink">Laute, Silben und schnelles Wiedererkennen von Wörtern</td>
+							</tr>
+							<tr>
+								<td class="py-4 pr-4 font-bold text-primary">Der glatte Vorleser</td>
+								<td class="py-4 px-4">Liest flüssig und sauber vor, kann den Inhalt aber nicht nacherzählen</td>
+								<td class="py-4 pl-4 font-medium text-ink">Wortschatz, Wortbausteine und Satzbedeutung</td>
+							</tr>
+							<tr>
+								<td class="py-4 pr-4 font-bold text-primary">Der Doppel-Kletterer</td>
+								<td class="py-4 px-4">Sowohl Zuhören als auch Selbstlesen fallen noch schwer</td>
+								<td class="py-4 pl-4 font-medium text-ink">Erst kurze Hörgeschichten, danach genau dieselben Wörter lesen</td>
+							</tr>
+							<tr>
+								<td class="py-4 pr-4 font-bold text-primary">Der Schrift-Wechsler</td>
+								<td class="py-4 px-4">Kann bereits in einer anderen Sprache lesen</td>
+								<td class="py-4 pl-4 font-medium text-ink">Genau die Stellen, an denen deutsche Buchstaben und Laute abweichen</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+
+				<p>
+					Noch ein wichtiger Hinweis beim Zuhören: Manche Kinder lesen mit einem deutlichen Akzent vor, können die Geschichte danach aber wunderbar nacherzählen. Das ist meist nur eine Frage der Aussprache, kein Leseproblem – und gibt sich mit guten sprachlichen Vorbildern von selbst. Aufmerksam solltest du beim umgekehrten Fall werden: wenn die Aussprache fast perfekt klingt, die Nacherzählung aber leer bleibt.
+				</p>
+				<p>
+					Diese Profile sind übrigens keine starren Schubladen. Ein Kind kann innerhalb eines einzigen Schuljahres von einem Typ zum nächsten wechseln. Und genau das ist die gute Nachricht: Gezieltes Üben bringt echte Bewegung hinein.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 7: TEN-MINUTE KITCHEN-TABLE CHECK -->
+		<section id="ten-minute-check" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Der 10-Minuten-Check für den Küchentisch
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<ol class="space-y-5 pl-1">
+					<li class="flex items-start gap-4">
+						<span class="font-display font-extrabold text-2xl text-vermillion shrink-0 leading-snug">1.</span>
+						<div>
+							<strong class="text-ink font-bold">Dein Kind liest.</strong> Sucht fünf oder sechs unbekannte Sätze aus. Achte darauf, ob es Wörter errät, lange Pausen macht oder in der Zeile verrutscht.
+						</div>
+					</li>
+					<li class="flex items-start gap-4">
+						<span class="font-display font-extrabold text-2xl text-vermillion shrink-0 leading-snug">2.</span>
+						<div>
+							<strong class="text-ink font-bold">Dein Kind hört zu.</strong> Lies einen anderen Text mit ähnlichem Schwierigkeitsgrad vor oder spiel eine Höraufnahme ab. Bitte dein Kind, das Gehörte nachzuerzählen – in jeder Sprache, die du verstehst.
+						</div>
+					</li>
+					<li class="flex items-start gap-4">
+						<span class="font-display font-extrabold text-2xl text-vermillion shrink-0 leading-snug">3.</span>
+						<div>
+							<strong class="text-ink font-bold">Dein Kind liest Quatschwörter.</strong> Probiert <span class="font-reading font-bold text-primary">Lume, Schaute, Preik, Stinf, Möchel</span>. Erfundene Wörter lassen sich nicht aus dem Gedächtnis erraten – sie zeigen ungeschminkt, wie gut das reine Entziffern klappt.
+						</div>
+					</li>
+				</ol>
+
+				<blockquote class="my-8 border-l-4 border-brand-yellow pl-6 py-2">
+					<p class="text-slate-700">
+						Hakt es vor allem bei den <strong class="text-ink font-bold">Schritten 1 und 3</strong>, liegt der Engpass beim Dekodieren. Liegt die Schwierigkeit eher bei <strong class="text-ink font-bold">Schritt 2</strong> – oder liest dein Kind flüssig, kann aber kaum etwas wiedergeben –, braucht das Sprachverständnis Unterstützung. Dieser kleine Check ist ein Gesprächseinstieg, keine Diagnose. Teile deine Beobachtungen mit der Lehrkraft. Und falls die Schwierigkeiten in allen Sprachen deines Kindes auftreten, lass am besten das Gehör überprüfen und eine gezielte Lese-Diagnostik durchführen.
+					</p>
+				</blockquote>
+			</div>
+		</section>
+
+		<!-- SECTION 8: TEN MINUTES A DAY -->
+		<section id="ten-minutes-daily" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Zehn Minuten am Tag
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<ul class="space-y-4">
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Hinhören:</strong> Sprich ein Wort langsam vor und lass dein Kind die Laute oder Silben mitzählen. Danach noch einmal gemeinsam sprechen.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Mitlesen beim Hören:</strong> Spiel eine kurze Aufnahme ab, während dein Kind im Text mit dem Finger mitfährt, und lass es den Abschnitt danach selbst lesen. Das Ohr zieht die Augen mit.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Zerlegen:</strong> Nimm Wörter in ihre Bausteine auseinander (<span class="font-reading font-semibold text-primary">ver + steh + en</span>, <span class="font-reading font-semibold text-primary">Haus + Tür</span>) und setzt sie danach wieder als ganzes Wort zusammen.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Vorstellen:</strong> Frag nach, was das Wort bedeutet, und baut es gemeinsam in einen neuen Satz ein.</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div><strong class="text-ink font-bold">Nochmal lesen:</strong> Kehrt zwei- oder dreimal zum selben kurzen Text zurück, bis er flüssig läuft. Genau durch dieses Wiederholen wird Worterkennung automatisch.</div>
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- SECTION 9: YOU DO NOT NEED PERFECT GERMAN -->
+		<section class="pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Du brauchst kein perfektes Deutsch
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					Erzähl Geschichten, erklär die Welt und stell Fragen in der Sprache, die du selbst am besten sprichst. Eine zweite Sprache ist kein Makel, den man reparieren müsste – und eine starke Erstsprache ist ein Schatz, kein Hindernis. Lass das deutsche Sprachvorbild von guten Quellen kommen: aus Büchern, Hörspielen, der Schule, von Freunden und durchdachten Lernwerkzeugen. Du musst nicht der Deutschlehrer deines Kindes sein. Deine wichtigste Rolle ist es, aufmerksam hinzuschauen und zu merken, an welcher Stelle dein Kind gerade Unterstützung braucht.
+				</p>
+			</div>
+		</section>
+
+		<!-- CLOSING: WHERE SMARTMEISTER FITS -->
+		<section class="pt-10 border-t-2 border-primary/15 reveal">
+			<div class="bg-ink text-white rounded-[2rem] p-8 sm:p-11 md:p-12 relative overflow-hidden shadow-xl">
+				<div aria-hidden="true" class="absolute top-0 right-0 w-72 h-72 rounded-full bg-poolDeep mix-blend-screen opacity-70 blur-[80px] pointer-events-none"></div>
+				
+				<div class="relative z-10 space-y-6">
+					<h2 class="font-display text-2xl sm:text-3xl md:text-[2.15rem] font-extrabold leading-[1.2] text-brand-yellow">
+						Wo smartmeister ansetzt
+					</h2>
+					<p class="text-lg sm:text-xl text-white/90 leading-[1.75] font-medium">
+						smartmeister verbindet Lesen und Sprachverständnis – mit Fokus darauf, Wörter sicher zu erkennen, in ihre Bausteine zu zerlegen und genau die Hörfähigkeiten zu stärken, auf denen beides aufbaut:
+					</p>
+					<ul class="space-y-4 text-base sm:text-lg text-white/85 leading-relaxed">
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Laute heraushören:</strong> Kurze Hörübungen trainieren gezielt die deutschen Laute, denen mehrsprachige Kinder neu begegnen – noch bevor sie sie selbst lesen müssen.</div>
+						</li>
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Wörter zerlegen:</strong> Silben- und Wortanalysen mit Audioausgabe sorgen dafür, dass Klang, Schreibweise und Bedeutung gemeinsam gelernt werden.</div>
+						</li>
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Verständnis prüfen:</strong> Dein Kind liest einen kurzen Text, hört ihn an und zeigt anschließend, was es verstanden hat – damit Leseverständnis wirklich überprüft und nicht bloß vorausgesetzt wird.</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+	</article>
+
+</main>
+
+<!-- WAITLIST CTA -->
+<section class="bg-brand-yellow px-6 py-20 md:py-28" id="waitlist">
+	<div class="max-w-4xl mx-auto text-center reveal">
+		<p class="font-hand text-2xl sm:text-3xl text-vermillion -rotate-1 mb-4">Bereit für echte Lesesicherheit?</p>
+		<h2 class="font-display text-ink font-extrabold text-[2.25rem] sm:text-5xl md:text-6xl leading-tight tracking-tight mb-10 text-balance">
+			Begleite dein Kind – und bleib selbst mitten in der Geschichte.
+		</h2>
+		<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+			<a href="./index.html#waitlist" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-ink text-white px-9 py-5 rounded-2xl font-bold text-lg sm:text-xl hover:scale-105 transition shadow-2xl">
+				Auf die Warteliste
+				<span class="material-symbols-outlined">arrow_forward</span>
+			</a>
+			<a href="./how-it-works.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/80 hover:bg-white text-ink px-8 py-5 rounded-2xl font-bold text-lg transition">
+				So funktioniert’s
+			</a>
+		</div>
+	</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white pt-16 md:pt-24 pb-12">
+	<div class="max-w-7xl mx-auto px-6 sm:px-8 grid md:grid-cols-4 gap-12 border-b border-white/10 pb-12 md:pb-16">
+		<div class="md:col-span-2 space-y-6">
+			<a href="./index.html" title="Startseite" class="text-3xl font-extrabold tracking-tight">smart<span class="text-brand-accent">|</span>meister</a>
+			<p class="text-white/60 text-lg max-w-sm leading-relaxed">Ein deutscher Lesecoach für Kinder in der 1. bis 5. Klasse.</p>
+		</div>
+		<div class="space-y-6">
+			<h3 class="text-sm font-black text-brand-yellow uppercase tracking-widest">Lesehilfen</h3>
+			<ul class="space-y-3 text-white/80 font-medium">
+				<li>Vorlesefunktion &amp; langsames Tempo</li>
+				<li>Silbenfarben &amp; Zeilenfokus</li>
+				<li>Übersetzung per Antippen</li>
+				<li>Verständnis-Quizze</li>
+			</ul>
+		</div>
+		<div class="space-y-6">
+			<h3 class="text-xs font-black text-brand-yellow uppercase tracking-widest">Erkenntnisse</h3>
+			<ul class="space-y-3 text-white/80 font-medium mb-3">
+				<li><a href="./wie_deutsch_lesen_lernen_fuer_kinder_besser_funktioniert.html" class="inline-block py-1 hover:text-white transition">Wie deutsch wirklich verbessern</a></li>
+				<li><a href="./warum_kinder_beim_deutsch_lesen_lernen_stolpern.html" class="inline-block py-1 hover:text-white transition">Wieso Kinder mit deutsch Probleme haben.</a></li>
+				<li><a href="./silbenschrift_und_sprechsilben_besser_deutsch_lernen_und_lesen.html" class="inline-block py-1 hover:text-white transition">Mit Silbenschrift besser deutsch lernen.</a></li>
+			</ul>
+			<h3 class="text-sm font-black text-brand-yellow uppercase tracking-widest">Rechtliches</h3>
+			<ul class="space-y-3 text-white/80 font-medium">
+				<li><a href="privacy_sm_lp.html" class="hover:text-white transition">Datenschutz</a></li>
+				<li><a href="./imprnt_sm.html" class="hover:text-white transition">Impressum</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="max-w-7xl mx-auto px-6 sm:px-8 pt-10 text-center md:text-left text-white/40 text-sm font-medium">
+		<p>&copy; 2025–2026 Smartmeister Learning. Entwickelt von mehrsprachigen Eltern.</p>
+	</div>
+</footer>
+
+<script>
+	// 1. Mobile Navigation Toggle
+	(function() {
+		var toggleBtn = document.getElementById('menu-toggle');
+		var mobileMenu = document.getElementById('mobile-menu');
+		if (!toggleBtn || !mobileMenu) return;
+
+		toggleBtn.addEventListener('click', function() {
+			var isHidden = mobileMenu.classList.contains('hidden');
+			if (isHidden) {
+				mobileMenu.classList.remove('hidden');
+				toggleBtn.setAttribute('aria-expanded', 'true');
+			} else {
+				mobileMenu.classList.add('hidden');
+				toggleBtn.setAttribute('aria-expanded', 'false');
+			}
+		});
+	})();
+
+	// 2. Reading Progress Bar
+	(function() {
+		var progressBar = document.getElementById('reading-progress');
+		if (!progressBar) return;
+
+		function updateProgress() {
+			var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+			var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+			var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+			progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+		}
+
+		window.addEventListener('scroll', updateProgress, { passive: true });
+		updateProgress();
+	})();
+
+	// 3. Scroll Reveal Logic
+	(function() {
+		var items = document.querySelectorAll('.reveal');
+		if ('IntersectionObserver' in window) {
+			var io = new IntersectionObserver(function(entries) {
+				entries.forEach(function(entry) {
+					if (entry.isIntersecting) { 
+						entry.target.classList.add('is-visible'); 
+						io.unobserve(entry.target); 
+					}
+				});
+			}, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+			
+			for (var i = 0; i < items.length; i++) {
+				io.observe(items[i]);
+			}
+		} else {
+			for (var j = 0; j < items.length; j++) {
+				items[j].classList.add('is-visible');
+			}
+		}
+	})();
+</script>
+</body>
+</html>
