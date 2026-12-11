@@ -625,6 +625,24 @@
 </footer>
 
 <script>
+	// 0. Mobile Navigation Toggle
+	(function() {
+		var toggleBtn = document.getElementById('menu-toggle');
+		var mobileMenu = document.getElementById('mobile-menu');
+		if (!toggleBtn || !mobileMenu) return;
+
+		toggleBtn.addEventListener('click', function() {
+			var isHidden = mobileMenu.classList.contains('hidden');
+			if (isHidden) {
+				mobileMenu.classList.remove('hidden');
+				toggleBtn.setAttribute('aria-expanded', 'true');
+			} else {
+				mobileMenu.classList.add('hidden');
+				toggleBtn.setAttribute('aria-expanded', 'false');
+			}
+		});
+	})();
+
 	// 1. Robust JavaScript Infinite Auto-Scroller for older browsers
 	(function() {
 		var track = document.getElementById('auto-scroller');
