@@ -21,6 +21,24 @@
   </url>
 
   <url>
+	<loc>https://smartmeister.app/app_comparison_learning_german_for_children_primary_school_age.html</loc>
+	<xhtml:link rel="alternate" hreflang="en-de" href="https://smartmeister.app/app_comparison_learning_german_for_children_primary_school_age.html"/>
+	<xhtml:link rel="alternate" hreflang="de-de" href="https://smartmeister.app/app_vergleich_deutsch_lernen_fuer_kinder_grundschulalter.html"/>
+	<lastmod>2026-12-12</lastmod>
+	<changefreq>weekly</changefreq>
+	<priority>0.9</priority>
+  </url>
+  
+  <url>
+	<loc>https://smartmeister.app/app_vergleich_deutsch_lernen_fuer_kinder_grundschulalter.html</loc>
+	<xhtml:link rel="alternate" hreflang="de-de" href="https://smartmeister.app/app_vergleich_deutsch_lernen_fuer_kinder_grundschulalter.html"/>
+	<xhtml:link rel="alternate" hreflang="en-de" href="https://smartmeister.app/app_comparison_learning_german_for_children_primary_school_age.html"/>
+	<lastmod>2026-12-12</lastmod>
+	<changefreq>weekly</changefreq>
+	<priority>0.9</priority>
+  </url>
+
+  <url>
 	<loc>https://smartmeister.app/learn_german_for_non_german_speakers_translation_and_pronunciation_repetition.html</loc>
 	<xhtml:link rel="alternate" hreflang="en-de" href="https://smartmeister.app/learn_german_for_non_german_speakers_translation_and_pronunciation_repetition.html"/>
 	<xhtml:link rel="alternate" hreflang="de-de" href="https://smartmeister.app/deutsch_lernen_fuer_nicht-deutsch-sprachler_uebersetzung_und_wiederholung_ratgeber.html"/>
