@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="all">
+	<title>Learning German, Ages 6–11: How Duolingo, Babbel, Smartmeister, Memrise, eKidz compare</title> 
+	<meta name="description" content="A practical, research-informed comparison of language apps for multilingual children learning German in primary school (Grades 1–5)—and what actually helps when parents don’t speak German at home.">
+	<meta property="og:title" content="Learning German, Ages 6–11: A Parent’s Guide to Duolingo, Babbel, Smartmeister, Rosetta Stone, Memrise, and eKidz.eu">
+	<meta property="og:description" content="How Duolingo, Babbel, Rosetta Stone, Memrise, eKidz.eu, and Smartmeister compare for multilingual primary-school children learning German as a second language (DaZ).">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Smartmeister">
+	<meta name="theme-color" content="#FFFDF4">
+	<link rel="icon" type="image/x-icon" href="https://smartmeister.app/smartmeister-favicon.png">
+
+	<script>document.documentElement.classList.add('js');</script>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+	<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Gochi+Hand&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;icon_names=arrow_forward,check_circle&amp;display=block" rel="stylesheet">
+	
+	<script>
+		tailwind.config = {
+			theme: {
+				extend: {
+					fontFamily: {
+						sans: ['Plus Jakarta Sans', 'sans-serif'],
+						display: ['Bricolage Grotesque', 'Plus Jakarta Sans', 'sans-serif'],
+						hand: ['Gochi Hand', 'cursive'],
+						reading: ['Andika', 'Plus Jakarta Sans', 'sans-serif'],
+					},
+					colors: {
+						primary: '#2e2195',
+						'brand-yellow': '#FFD64A',
+						'brand-accent': '#FF4D4D',
+						'light-bg': '#FFFDF4',
+						brandDeep: '#0d0b21',
+						vermillion: '#E34234',
+						ink: '#1b1550',
+						poolDeep: '#4316A8',
+						poolLime: '#C8ED69',
+						poolPeach: '#FFC18A',
+						poolBlue: '#65BDF2',
+						poolLilac: '#D6A8FF',
+						poolMint: '#B5E7C4',
+						poolOrange: '#F98232',
+						poolSky: '#8DEBFA'
+					}
+				}
+			}
+		}
+	</script>
+	<style>
+		* { font-variant-ligatures: none; }
+		html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+		body { -webkit-tap-highlight-color: transparent; }
+		
+		.js .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1); }
+		.js .reveal.is-visible { opacity: 1; transform: none; }
+
+		/* Reading progress bar */
+		#reading-progress {
+			position: fixed;
+			top: 0;
+			left: 0;
+			height: 4px;
+			background: linear-gradient(90deg, #2e2195, #FF4D4D, #FFD64A);
+			z-index: 60;
+			width: 0%;
+			transition: width 0.1s ease-out;
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			*, *::before, *::after { transition: none !important; }
+			.js .reveal { opacity: 1; transform: none; }
+		}
+	</style>
+</head>
+<body class="font-sans text-slate-800 bg-light-bg overflow-x-hidden selection:bg-brand-yellow selection:text-ink">
+
+<!-- READING PROGRESS BAR -->
+<div id="reading-progress" aria-hidden="true"></div>
+
+<!-- NAVIGATION -->
+<nav class="fixed top-0 left-0 right-0 bg-light-bg/85 backdrop-blur-md z-50 border-b border-slate-200/60" aria-label="Main">
+	<div class="max-w-7xl mx-auto px-5 sm:px-6 h-16 md:h-20 flex items-center justify-between gap-3 sm:gap-4 md:gap-2 lg:gap-3 xl:gap-4">
+		<a href="./index.html" title="Home" class="text-xl sm:text-2xl font-extrabold tracking-tight text-primary shrink-0">
+			Smart<span class="text-brand-accent">|</span>meister
+		</a>
+		<div class="hidden md:flex items-center gap-8 md:gap-4 lg:gap-6 xl:gap-8">
+			<a href="./index.html#method" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">How it works</a>
+			<a href="./index.html#demo" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Try it</a>
+			<a href="./index.html#features" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Features</a>
+			<a href="./learn-german-reading-and-pronunciation-training.html" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">Learn More</a>
+			<a href="./about_smartmeister_german_primary_school_children_improve_subject_abilities.html" class="font-semibold text-base md:text-sm lg:text-base hover:text-primary transition">About us</a>
+		</div>
+		<div class="flex items-center gap-3">
+			<a class="hidden lg:flex items-center text-slate-600 hover:text-primary transition font-medium text-sm pr-4 border-r border-slate-200" href="./app_vergleich_deutsch_lernen_fuer_kinder_grundschulalter.html" title="Deutsch" hreflang="de">
+				<span aria-hidden="true" class="split-flag"></span><span><b>EN</b> / DE</span>
+			</a>
+			<a href="#waitlist" class="bg-primary text-white px-5 py-2.5 rounded-full font-bold hover:scale-105 transition active:scale-95 shadow-lg shadow-primary/20 text-sm sm:text-base md:text-sm lg:text-base">
+				<span class="hidden sm:inline">Get early access</span><span class="sm:hidden">Join</span>
+			</a>
+			<button id="menu-toggle" class="md:hidden text-primary p-2 -mr-2 rounded-full" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+				<svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+					<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+				</svg>
+			</button>
+		</div>
+	</div>
+	<div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 absolute w-full left-0">
+		<div class="flex flex-col px-6 py-4 gap-1 shadow-xl max-h-[calc(100vh-4rem)] overflow-y-auto">
+			<a href="./index.html#method" class="font-semibold text-base py-3 border-b border-slate-100">How it works</a>
+			<a href="./index.html#demo" class="font-semibold text-base py-3 border-b border-slate-100">Try it</a>
+			<a href="./index.html#features" class="font-semibold text-base py-3 border-b border-slate-100">Features</a>
+			<a href="./learn-german-reading-and-pronunciation-training.html" class="font-semibold text-base py-3 border-b border-slate-100">Learn more</a>
+			<a href="./about_smartmeister_german_primary_school_children_improve_subject_abilities.html" class="font-semibold text-base py-3 border-b border-slate-100">About us</a>
+			<a class="flex items-center text-slate-600 font-medium text-sm pt-3" href="./app_vergleich_deutsch_lernen_fuer_kinder_grundschulalter.html" hreflang="de"><span aria-hidden="true" class="split-flag"></span><span><b>EN</b> / DE</span></a>
+			<hr class="w-full border-b border-slate-300">
+			<p class="font-normal text-lg py-3 pt-6 text-slate-800">Insights</p>
+			<a href="./how_learning_german_language_reading_vocabulary_works_better_for_kids.html" class="font-semibold text-base py-3 border-b border-slate-100">How language really improves</a>
+			<a href="./why_children_stumble_over_german_language_learning.html" class="font-semibold text-base py-3 border-b border-slate-100">Why children struggle with German</a>
+			<a href="./learning_german_with_syllable_color_coding_segmentation.html" class="font-semibold text-base py-3 border-b border-slate-100">Learn German with colour-coded syllables</a>
+			<a href="./learn_german_for_non_german_speakers_translation_and_pronunciation_repetition.html" class="font-semibold text-base py-3 border-b border-slate-100">Translation &amp; voice replay improve reading</a>
+			<a href="./learning_german_children_german_second_language_parent_guide.html" class="font-semibold text-base py-3 border-b border-slate-100">Improve German for multilingual kids</a>
+			<a href="./app_comparison_learning_german_for_children_primary_school_age.html" class="font-semibold text-base py-3 border-b border-slate-100">Comparison of apps for learning German</a>
+		</div>
+	</div>
+</nav>
+
+<main class="pt-28 md:pt-36 pb-20 md:pb-32">
+
+	<!-- ARTICLE HEADER -->
+	<header class="relative max-w-3xl mx-auto px-6 sm:px-10 md:px-8 pb-12 md:pb-16 reveal">
+		<div aria-hidden="true" class="absolute -top-12 left-1/2 -translate-x-1/2 w-[520px] h-[520px] rounded-full bg-brand-yellow/25 blur-[110px] -z-10 pointer-events-none"></div>
+
+		<p class="font-hand text-2xl sm:text-[1.75rem] text-vermillion -rotate-1 mb-4">
+			smartmeister &middot; Parent Guide
+		</p>
+
+		<h1 class="font-display text-[2.35rem] sm:text-5xl md:text-[3.45rem] lg:text-[3.85rem] font-extrabold text-primary leading-[1.09] tracking-tight text-balance mb-6">
+			Learning German, Ages 6–11: A Parent’s Guide to Duolingo, Babbel, Smartmeister, Rosetta Stone, Memrise, and eKidz.eu
+		</h1>
+
+		<p class="text-xl sm:text-2xl text-ink/85 font-semibold leading-snug text-pretty">
+			An honest, practical look at popular language apps for multilingual children in German primary school (Grades 1–5)—and which ones actually help when German isn’t spoken fluently at home
+		</p>
+
+		<!-- Minimal Text-Link Chapter Navigation -->
+		<nav aria-label="Article sections" class="mt-10 pt-6 border-t border-slate-200/80">
+			<ol class="grid sm:grid-cols-2 gap-x-8 gap-y-2.5 text-sm sm:text-base font-semibold text-slate-600">
+				<li><a href="#what-learners-need" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">01.</span> What multilingual learners actually need</a></li>
+				<li><a href="#apps-one-by-one" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">02.</span> Popular language apps, one by one</a></li>
+				<li><a href="#smartmeister" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">03.</span> And Smartmeister? Built for DaZ readers</a></li>
+				<li><a href="#side-by-side" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">04.</span> Side-by-side app comparison</a></li>
+				<li><a href="#bottom-line" class="hover:text-primary transition inline-flex items-baseline gap-2"><span class="text-vermillion font-bold">05.</span> Which app fits your family best?</a></li>
+			</ol>
+		</nav>
+	</header>
+
+	<!-- ARTICLE BODY -->
+	<article class="max-w-3xl mx-auto px-6 sm:px-10 md:px-8 space-y-16 md:space-y-24">
+
+		<!-- SECTION 1: WHAT MULTILINGUAL LEARNERS NEED -->
+		<section id="what-learners-need" class="scroll-mt-28 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				First, a reminder: What multilingual German learners actually need
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					If your child is growing up with two or more languages and learning German as a second language, they are tackling something genuinely harder at school than their monolingual classmates. Every day, they have to read, understand, pronounce, speak, and listen in a language they are still actively acquiring—while at home they mostly speak, and perhaps read or listen to stories, in their first language.
+				</p>
+				<p>
+					Research on German as a second language (<em>Deutsch als Zweitsprache</em>, or DaZ) points consistently to the same five ingredients that act as real learning boosters for these children. They are worth keeping front and center, because most mainstream language apps quietly skip them:
+				</p>
+
+				<ul class="space-y-5 pt-2">
+					<li class="flex items-start gap-3.5">
+						<span class="text-vermillion font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Ear before eye.</strong> Children need to hear plenty of natural, accurate German read aloud slowly and clearly before they can be expected to decode it on the page. Listening to a story measurably strengthens both story comprehension and word learning for second-language readers.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-vermillion font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Syllables, not intimidating letter chains.</strong> Long German compound words like <span class="font-reading font-bold text-ink">Schneckenhaus</span> or <span class="font-reading font-bold text-ink">Wetterbericht</span> can stop young readers cold. The syllable method (<em>Silbenmethode</em>), widely used in German primary classrooms, breaks words into rhythmic beats so children can chunk them—a huge help when vocabulary and pronunciation habits are still taking shape.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-vermillion font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">A safe, private space to practice speaking.</strong> Many multilingual children hesitate to read aloud in class out of fear of mispronouncing a word. Being able to record themselves, listen back, and try again without an audience is quietly one of the most valuable features a reading app can offer.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-vermillion font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Real comprehension checks.</strong> Following a plot and answering &ldquo;what happened, and why?&rdquo; is what separates genuine reading practice from memorizing isolated flashcards. Translation support matters here too—a child can only answer a question they actually understand.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-vermillion font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Support when parents don’t speak German fluently.</strong> For many families, this is the deciding factor. When Mom or Dad cannot read German homework aloud, the app itself has to carry more of the load: clear audio, intuitive structure, and a way for parents to follow along in their own language.
+						</div>
+					</li>
+				</ul>
+
+				<p class="pt-2 font-medium text-ink">
+					Keep that checklist in mind—it makes a reliable yardstick for the six apps reviewed below.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 2: THE APPS ONE BY ONE -->
+		<section id="apps-one-by-one" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-10 text-balance">
+				The apps, one by one
+			</h2>
+
+			<div class="space-y-14 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+
+				<!-- App 1: Duolingo -->
+				<div class="space-y-4">
+					<h3 class="font-display text-2xl sm:text-[1.75rem] font-extrabold text-ink leading-snug">
+						<span class="text-vermillion mr-1.5">1.</span> Duolingo: Fun, free, and not really built for six-year-olds
+					</h3>
+					<ul class="space-y-3 pt-1">
+						<li><strong class="text-ink font-bold">What it is:</strong> The world’s most popular language app, offering a German course built around short, gamified drills, daily streaks, and its famous green owl.</li>
+						<li><strong class="text-ink font-bold">Best for:</strong> Older kids, teens, and adults building daily vocabulary habits. For primary-school children, it only works with a parent sitting alongside.</li>
+						<li><strong class="text-ink font-bold">For ages 6–11:</strong> Duolingo’s own terms of service set the minimum user age at 13+. Parents should be cautious handing it to younger children due to its heavy gamification, cheeky tone, and non-immersive approach. While streak mechanics motivate older learners, they often create unnecessary screen-time stress for younger kids.</li>
+						<li><strong class="text-ink font-bold">Method &amp; complexity:</strong> Gamified repetition combining spaced vocabulary and short sentence exercises. Easy to start and undeniably engaging, yet shallow when it comes to true speaking or reading fluency—with no syllable support and no read-aloud of connected stories.</li>
+					</ul>
+				</div>
+
+				<!-- App 2: Babbel -->
+				<div class="space-y-4 pt-8 border-t border-slate-200/60">
+					<h3 class="font-display text-2xl sm:text-[1.75rem] font-extrabold text-ink leading-snug">
+						<span class="text-vermillion mr-1.5">2.</span> Babbel: The serious adult’s app—and it says so itself
+					</h3>
+					<ul class="space-y-3 pt-1">
+						<li><strong class="text-ink font-bold">What it is:</strong> A subscription platform offering structured, professionally crafted lessons aimed at adults and older students—no cartoon mascots, no games for the sake of games.</li>
+						<li><strong class="text-ink font-bold">Best for:</strong> Teens and adults, including parents who want to learn or brush up on their own German alongside their child (a genuinely worthwhile way to use it).</li>
+						<li><strong class="text-ink font-bold">For ages 6–11:</strong> Not suitable on its own. Babbel’s terms set the minimum age at 13–14, and for primary-school DaZ learners it misses the mark twice: it leans heavily on English explanations, and its lessons revolve around adult scenarios (work, travel, restaurants) rather than school or playground German.</li>
+						<li><strong class="text-ink font-bold">Method &amp; complexity:</strong> Dialogue- and grammar-focused 10-to-15-minute lessons. The interface is clean and straightforward, but the content is designed for adult minds. If you try it, use it for yourself—a parent growing more confident in German lifts the whole household.</li>
+					</ul>
+				</div>
+
+				<!-- App 3: Rosetta Stone -->
+				<div class="space-y-4 pt-8 border-t border-slate-200/60">
+					<h3 class="font-display text-2xl sm:text-[1.75rem] font-extrabold text-ink leading-snug">
+						<span class="text-vermillion mr-1.5">3.</span> Rosetta Stone: Solid, pricey, and immersion without a safety net
+					</h3>
+					<ul class="space-y-3 pt-1">
+						<li><strong class="text-ink font-bold">What it is:</strong> A longtime industry staple known for its &ldquo;Dynamic Immersion&rdquo; method: photos paired strictly with the target language, with zero translations and zero native-language explanations. Available by subscription, including a homeschool edition aimed at families.</li>
+						<li><strong class="text-ink font-bold">Best for:</strong> Self-motivated learners from roughly Grade 3 upward (homeschool materials typically target ages 8+), and DaZ parents who want their child learning without falling back on English.</li>
+						<li><strong class="text-ink font-bold">For ages 6–11:</strong> Doable, though demanding. Pure immersion with no translation is a steep climb for a six-year-old who hasn’t yet built basic German vocabulary, and the standard consumer app is geared toward ages 13+. The homeschool edition works better for a focused 8-to-11-year-old <em>if</em> a parent can sit beside them to guide the way.</li>
+						<li><strong class="text-ink font-bold">Method &amp; complexity:</strong> Systematic, ad-free, and well-produced, though fairly dry. Built-in speech recognition provides helpful pronunciation feedback, but there are no connected stories, no syllable support, and no scaffolding for a parent who doesn’t already speak German.</li>
+					</ul>
+				</div>
+
+				<!-- App 4: Memrise -->
+				<div class="space-y-4 pt-8 border-t border-slate-200/60">
+					<h3 class="font-display text-2xl sm:text-[1.75rem] font-extrabold text-ink leading-snug">
+						<span class="text-vermillion mr-1.5">4.</span> Memrise: Video-based and lively, but aimed at teens
+					</h3>
+					<ul class="space-y-3 pt-1">
+						<li><strong class="text-ink font-bold">What it is:</strong> A vocabulary-and-phrases app built around short video clips of everyday native speakers, spaced repetition, and AI conversation practice.</li>
+						<li><strong class="text-ink font-bold">Best for:</strong> Teenagers and adults who want to hear how Germans actually speak in real life rather than stiff textbook phrasing.</li>
+						<li><strong class="text-ink font-bold">For ages 6–11:</strong> Not suited for independent use. Commonly rated 13+, it includes user-generated-style video clips and open AI chat features that parent guides flag for teens rather than primary schoolers. Younger children also tend to struggle with the natural speed of the native-speaker videos.</li>
+						<li><strong class="text-ink font-bold">Method &amp; complexity:</strong> Moderate complexity. Valuable ear training for a motivated teenager, yet it offers no reading-fluency scaffolding, no syllable breakdown, and no story-based comprehension work.</li>
+					</ul>
+				</div>
+
+				<!-- App 5: eKidz.eu -->
+				<div class="space-y-4 pt-8 border-t border-slate-200/60">
+					<h3 class="font-display text-2xl sm:text-[1.75rem] font-extrabold text-ink leading-snug">
+						<span class="text-vermillion mr-1.5">5.</span> eKidz.eu: German storybooks crafted for beginning readers
+					</h3>
+					<ul class="space-y-3 pt-1">
+						<li><strong class="text-ink font-bold">What it is:</strong> A German language-learning and reading app for children roughly ages 5–10, centered on leveled storybooks with narration, AI-assisted reading practice, and comprehension exercises.</li>
+						<li><strong class="text-ink font-bold">Best for:</strong> Beginning readers and multilingual children in primary school.</li>
+						<li><strong class="text-ink font-bold">For ages 6–11:</strong> Rated 4+, story-driven, presented in German throughout, and equipped with dedicated parent and teacher modes.</li>
+						<li><strong class="text-ink font-bold">Method &amp; complexity:</strong> Audiobook-first reading paired with comprehension questions—meaning it handles both &ldquo;ear before eye&rdquo; and reading checks well, with a clear focus on helping children learn to read German.</li>
+					</ul>
+				</div>
+
+			</div>
+		</section>
+
+		<!-- SECTION 3: SMARTMEISTER -->
+		<section id="smartmeister" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				And Smartmeister? Made specifically for kids with German as a second language
+			</h2>
+			<div class="space-y-6 text-lg sm:text-[1.1875rem] text-slate-700 leading-[1.82]">
+				<p>
+					Smartmeister is a DaZ-focused German language and reading app built from the ground up for primary-school children whose parents don’t speak German fluently and can’t easily read aloud to them in German at home. Rather than adapting an adult course for kids, every feature is designed to close early reading and vocabulary gaps step by step:
+				</p>
+
+				<ul class="space-y-4 pt-1">
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Syllable-beat pronunciation with unhurried pauses:</strong> Every word is broken into its rhythmic beats and spoken slowly enough for a child to echo—bringing the classroom <em>Silbenmethode</em> to life without dry worksheets.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Slow read-aloud mode with selectable voices:</strong> Children can listen to any story read clearly and at an adjustable pace, in a voice they enjoy, as many times as they like—putting ear firmly before eye.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Visual syllable highlighting:</strong> The text subtly shows where one syllable ends and the next begins, taking the intimidation out of long German compound words.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Audio and text comprehension checks with translation support:</strong> Children can listen to or read the question in a language they understand before answering, while parents can follow every step in their own home language.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Instant tap-to-translate in multiple languages:</strong> Tapping any word translates it into English, Spanish, or French (with more languages on the way) and reads the translation aloud—unlocking meaning without breaking the flow of the story.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Self-recording and playback:</strong> Children can record themselves reading aloud, listen back, and try again—getting low-pressure speaking practice without the nerves of a classroom audience.
+						</div>
+					</li>
+					<li class="flex items-start gap-3.5">
+						<span class="text-primary font-extrabold mt-1">&bull;</span>
+						<div>
+							<strong class="text-ink font-bold">Dyslexia / LRS-friendly design:</strong> Clear, reading-friendly typography and visual spacing support children who find decoding tough, whether due to dyslexia (LRS) or simply because they are learning to read in a second language.
+						</div>
+					</li>
+				</ul>
+
+				<p>
+					Smartmeister’s focus is deliberate: it builds German vocabulary, clear pronunciation, reading and listening fluency, and story comprehension—all through engaging narratives rather than noisy arcade mini-games. For multilingual households where parents can’t coach in German themselves, it removes the exact roadblocks children hit most often.
+				</p>
+			</div>
+		</section>
+
+		<!-- SECTION 4: SIDE BY SIDE TABLE -->
+		<section id="side-by-side" class="scroll-mt-28 pt-10 border-t border-slate-200/70 reveal">
+			<h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] font-extrabold text-ink leading-[1.14] tracking-tight mb-6 text-balance">
+				Side by side: How the six apps compare
+			</h2>
+			<div class="my-6 overflow-x-auto border-y-2 border-ink/15">
+				<table class="w-full text-left border-collapse text-sm sm:text-[0.98rem] min-w-[680px]">
+					<thead>
+						<tr class="border-b border-slate-300 text-ink font-display font-extrabold">
+							<th class="py-3.5 pr-3">App</th>
+							<th class="py-3.5 px-3">Child-suited (6–11)?</th>
+							<th class="py-3.5 px-3">Min. age</th>
+							<th class="py-3.5 px-3">For DaZ readers?</th>
+							<th class="py-3.5 px-3">Method</th>
+							<th class="py-3.5 pl-3">Parent needs German?</th>
+						</tr>
+					</thead>
+					<tbody class="divide-y divide-slate-200/80 text-slate-700">
+						<tr>
+							<td class="py-4 pr-3 font-display font-bold text-ink">Duolingo</td>
+							<td class="py-4 px-3">Partly (8+ with support)</td>
+							<td class="py-4 px-3">13+ (ToS)</td>
+							<td class="py-4 px-3">No</td>
+							<td class="py-4 px-3">Gamified drills</td>
+							<td class="py-4 pl-3">No, but app runs in English</td>
+						</tr>
+						<tr>
+							<td class="py-4 pr-3 font-display font-bold text-ink">Babbel</td>
+							<td class="py-4 px-3">No</td>
+							<td class="py-4 px-3">13–14 (ToS)</td>
+							<td class="py-4 px-3">No</td>
+							<td class="py-4 px-3">Adult lessons</td>
+							<td class="py-4 pl-3">No, but English-based</td>
+						</tr>
+						<tr>
+							<td class="py-4 pr-3 font-display font-bold text-ink">eKidz.eu</td>
+							<td class="py-4 px-3">Yes (5–10)</td>
+							<td class="py-4 px-3">4+</td>
+							<td class="py-4 px-3">Yes, core purpose</td>
+							<td class="py-4 px-3">Narrated stories + comprehension</td>
+							<td class="py-4 pl-3">Partly</td>
+						</tr>
+						<tr>
+							<td class="py-4 pr-3 font-display font-bold text-ink">Rosetta Stone</td>
+							<td class="py-4 px-3">Partly (8–11, homeschool)</td>
+							<td class="py-4 px-3">13+ consumer</td>
+							<td class="py-4 px-3">Only by immersion</td>
+							<td class="py-4 px-3">Immersion</td>
+							<td class="py-4 pl-3">Yes, to scaffold</td>
+						</tr>
+						<tr>
+							<td class="py-4 pr-3 font-display font-bold text-ink">Memrise</td>
+							<td class="py-4 px-3">No</td>
+							<td class="py-4 px-3">13+</td>
+							<td class="py-4 px-3">No</td>
+							<td class="py-4 px-3">Native-speaker videos</td>
+							<td class="py-4 pl-3">No, but English-based</td>
+						</tr>
+						<tr class="bg-brand-yellow/25 font-bold text-ink">
+							<td class="py-4 pr-3 font-display font-extrabold text-primary">Smartmeister</td>
+							<td class="py-4 px-3">Yes (6–11, Grades 1–5)</td>
+							<td class="py-4 px-3">n/a</td>
+							<td class="py-4 px-3">Yes, core purpose</td>
+							<td class="py-4 px-3">Read-aloud + syllables + comprehension</td>
+							<td class="py-4 pl-3">No</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</section>
+
+		<!-- CLOSING: BOTTOM LINE -->
+		<section id="bottom-line" class="scroll-mt-28 pt-10 border-t-2 border-primary/15 reveal">
+			<div class="bg-ink text-white rounded-[2rem] p-8 sm:p-11 md:p-12 relative overflow-hidden shadow-xl">
+				<div aria-hidden="true" class="absolute top-0 right-0 w-72 h-72 rounded-full bg-poolDeep mix-blend-screen opacity-70 blur-[80px] pointer-events-none"></div>
+				
+				<div class="relative z-10 space-y-6">
+					<h2 class="font-display text-2xl sm:text-3xl md:text-[2.15rem] font-extrabold leading-[1.2] text-brand-yellow">
+						Which app belongs on your home screen?
+					</h2>
+					<ul class="space-y-4 text-base sm:text-lg text-white/90 leading-relaxed">
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Looking for a playful vocabulary habit for an older kid or teen?</strong> Duolingo works well—ideally with a parent checking in nearby.</div>
+						</li>
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Want to strengthen your own German as a parent?</strong> Try Babbel—or Rosetta Stone if you prefer pure immersion.</div>
+						</li>
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Have a motivated teenager who wants real-world speech?</strong> Memrise is a strong fit.</div>
+						</li>
+						<li class="flex items-start gap-3">
+							<span class="material-symbols-outlined text-poolLime shrink-0 mt-1">check_circle</span>
+							<div><strong class="text-white font-bold">Have a 6-to-11-year-old who needs to read, pronounce, and understand German—without fluent German support at home?</strong> That is exactly what Smartmeister was built for: a story-based, DaZ-centered reading and language app that lets children listen, decode by syllable, translate in context, and record their own voice.</div>
+						</li>
+					</ul>
+					<p class="text-lg sm:text-xl font-semibold text-brand-yellow pt-2">
+						No app can replace bedtime stories, great classroom teachers, or hearing German out in the world. For multilingual families, though, the right tool can turn ten daily minutes of reading practice from an uphill battle into something your child actually asks to open.
+					</p>
+				</div>
+			</div>
+		</section>
+
+	</article>
+
+</main>
+
+<!-- WAITLIST CTA -->
+<section class="bg-brand-yellow px-6 py-20 md:py-28" id="waitlist">
+	<div class="max-w-4xl mx-auto text-center reveal">
+		<p class="font-hand text-2xl sm:text-3xl text-vermillion -rotate-1 mb-4">Ready for stress-free German reading?</p>
+		<h2 class="font-display text-ink font-extrabold text-[2.25rem] sm:text-5xl md:text-6xl leading-tight tracking-tight mb-10 text-balance">
+			Support your child’s reading journey—one story at a time.
+		</h2>
+		<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+			<a href="./index.html#waitlist" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-ink text-white px-9 py-5 rounded-2xl font-bold text-lg sm:text-xl hover:scale-105 transition shadow-2xl">
+				Join the waitlist
+				<span class="material-symbols-outlined">arrow_forward</span>
+			</a>
+			<a href="./how-it-works.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/80 hover:bg-white text-ink px-8 py-5 rounded-2xl font-bold text-lg transition">
+				How it works
+			</a>
+		</div>
+	</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-white pt-16 md:pt-24 pb-12">
+	<div class="max-w-7xl mx-auto px-6 sm:px-8 grid md:grid-cols-4 gap-12 border-b border-white/10 pb-12 md:pb-16">
+		<div class="md:col-span-2 space-y-6">
+			<a href="./index.html" title="Home" class="text-3xl font-extrabold tracking-tight">smart<span class="text-brand-accent">|</span>meister</a>
+			<p class="text-white/60 text-lg max-w-sm leading-relaxed">The German reading coach for kids in grades 1 through 5.</p>
+		</div>
+		<div class="space-y-6">
+			<h3 class="text-sm font-black text-brand-yellow uppercase tracking-widest">Reading Tools</h3>
+			<ul class="space-y-3 text-white/80 font-medium">
+				<li>Read-aloud &amp; slow syllable mode</li>
+				<li>Colored syllables &amp; line focus</li>
+				<li>Tap-to-translate words in context</li>
+				<li>Story comprehension check-ins</li>
+			</ul>
+		</div>
+		<div class="space-y-6">
+			<h3 class="text-xs font-black text-brand-yellow uppercase tracking-widest">Reading Guides</h3>
+			<ul class="space-y-3 text-white/80 font-medium mb-3">
+				<li><a href="./wie_deutsch_lesen_lernen_fuer_kinder_besser_funktioniert.html" class="inline-block py-1 hover:text-white transition">How language really sticks</a></li>
+				<li><a href="./warum_kinder_beim_deutsch_lesen_lernen_stolpern.html" class="inline-block py-1 hover:text-white transition">Why kids stumble when reading German</a></li>
+				<li><a href="./silbenschrift_und_sprechsilben_besser_deutsch_lernen_und_lesen.html" class="inline-block py-1 hover:text-white transition">Reading German with colored syllables</a></li>
+				<li><a href="./learn_german_for_non_german_speakers_translation_and_pronunciation_repetition.html" class="inline-block py-1 hover:text-white transition">Translation &amp; repetition as learning boosters</a></li>
+				<li><a href="./learning_german_children_german_second_language_parent_guide.html" class="inline-block py-1 hover:text-white transition">Improve German for multilingual kids</a></li>
+				<li><a href="./app_comparison_learning_german_for_children_primary_school_age.html" class="inline-block py-1 hover:text-white transition">Comparison of apps for learning German</a></li>
+			</ul>
+			<h3 class="text-sm font-black text-brand-yellow uppercase tracking-widest">Legal</h3>
+			<ul class="space-y-3 text-white/80 font-medium">
+				<li><a href="privacy_sm_lp.html" class="hover:text-white transition">Privacy Policy</a></li>
+				<li><a href="./imprnt_sm.html" class="hover:text-white transition">Imprint</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="max-w-7xl mx-auto px-6 sm:px-8 pt-10 text-center md:text-left text-white/40 text-sm font-medium">
+		<p>&copy; 2025–2026 Smartmeister Learning. Built by multilingual parents.</p>
+	</div>
+</footer>
+
+<script>
+	// 1. Mobile Navigation Toggle
+	(function() {
+		var toggleBtn = document.getElementById('menu-toggle');
+		var mobileMenu = document.getElementById('mobile-menu');
+		if (!toggleBtn || !mobileMenu) return;
+
+		toggleBtn.addEventListener('click', function() {
+			var isHidden = mobileMenu.classList.contains('hidden');
+			if (isHidden) {
+				mobileMenu.classList.remove('hidden');
+				toggleBtn.setAttribute('aria-expanded', 'true');
+			} else {
+				mobileMenu.classList.add('hidden');
+				toggleBtn.setAttribute('aria-expanded', 'false');
+			}
+		});
+	})();
+
+	// 2. Reading Progress Bar
+	(function() {
+		var progressBar = document.getElementById('reading-progress');
+		if (!progressBar) return;
+
+		function updateProgress() {
+			var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+			var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+			var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+			progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+		}
+
+		window.addEventListener('scroll', updateProgress, { passive: true });
+		updateProgress();
+	})();
+
+	// 3. Scroll Reveal Logic
+	(function() {
+		var items = document.querySelectorAll('.reveal');
+		if ('IntersectionObserver' in window) {
+			var io = new IntersectionObserver(function(entries) {
+				entries.forEach(function(entry) {
+					if (entry.isIntersecting) { 
+						entry.target.classList.add('is-visible'); 
+						io.unobserve(entry.target); 
+					}
+				});
+			}, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+			
+			for (var i = 0; i < items.length; i++) {
+				io.observe(items[i]);
+			}
+		} else {
+			for (var j = 0; j < items.length; j++) {
+				items[j].classList.add('is-visible');
+			}
+		}
+	})();
+</script>
+</body>
+</html>
